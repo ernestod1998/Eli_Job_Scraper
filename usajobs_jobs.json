@@ -1,30 +1,14 @@
 {
-  "scraped_at": "2026-11-20 23:10 UTC",
-  "total": 1,
+  "scraped_at": "2026-11-21 22:16 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "Securities and Exchange Commission",
-      "title": "SEC Fellow (Financial Analyst)",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov/job/891830300",
-      "date_posted": "2026-11-06",
-      "salary": "Starting at $168,396 Per year (SK 16)",
-      "ats": "USAJOBS",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-20T23:10:28.239605+00:00"
-    }
-  ],
+  "jobs": [],
   "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 66,
+    "location": 61,
     "stale": 0
   }
 }
