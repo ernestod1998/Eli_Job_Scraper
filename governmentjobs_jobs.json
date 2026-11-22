@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-21 22:17 UTC",
+  "scraped_at": "2026-11-22 22:35 UTC",
   "total": 72,
   "new_count": 0,
   "jobs": [
@@ -946,7 +946,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-21T22:17:01.117952+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212359+00:00"
     },
     {
       "company": "Superior Court, County of Santa Clara",
@@ -961,7 +961,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-20T23:11:28.455530+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212361+00:00"
     },
     {
       "company": "City of Sacramento",
@@ -976,7 +976,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-21T22:17:01.117929+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212337+00:00"
     },
     {
       "company": "County of San Mateo",
@@ -1006,7 +1006,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-21T22:17:01.117959+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212365+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1021,7 +1021,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-21T22:17:01.117947+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212353+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1036,7 +1036,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-21T22:17:01.117949+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212357+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1051,7 +1051,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-21T22:17:01.117953+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212360+00:00"
     },
     {
       "company": "City of Folsom",
@@ -1066,7 +1066,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-21T22:17:01.117955+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212362+00:00"
     },
     {
       "company": "City of Monrovia",
@@ -1081,7 +1081,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-21T22:17:01.117957+00:00"
+      "last_observed_at": "2026-11-22T22:35:01.212363+00:00"
     }
   ],
   "new_jobs": [],
