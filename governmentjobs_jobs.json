@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-22 22:35 UTC",
-  "total": 72,
-  "new_count": 0,
+  "scraped_at": "2026-11-24 03:26 UTC",
+  "total": 76,
+  "new_count": 4,
   "jobs": [
     {
       "company": "City of Rocklin (CA)",
@@ -946,7 +946,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-22T22:35:01.212359+00:00"
+      "last_observed_at": "2026-11-24T03:26:29.392215+00:00"
     },
     {
       "company": "Superior Court, County of Santa Clara",
@@ -976,7 +976,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-22T22:35:01.212337+00:00"
+      "last_observed_at": "2026-11-24T03:26:29.392194+00:00"
     },
     {
       "company": "County of San Mateo",
@@ -1006,7 +1006,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-22T22:35:01.212365+00:00"
+      "last_observed_at": "2026-11-24T03:26:29.392221+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1021,7 +1021,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-22T22:35:01.212353+00:00"
+      "last_observed_at": "2026-11-24T03:26:29.392211+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1036,7 +1036,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-22T22:35:01.212357+00:00"
+      "last_observed_at": "2026-11-24T03:26:29.392212+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1051,7 +1051,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-22T22:35:01.212360+00:00"
+      "last_observed_at": "2026-11-24T03:26:29.392217+00:00"
     },
     {
       "company": "City of Folsom",
@@ -1066,7 +1066,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-22T22:35:01.212362+00:00"
+      "last_observed_at": "2026-11-24T03:26:29.392218+00:00"
     },
     {
       "company": "City of Monrovia",
@@ -1081,10 +1081,131 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-22T22:35:01.212363+00:00"
+      "last_observed_at": "2026-11-24T03:26:29.392220+00:00"
+    },
+    {
+      "company": "Metropolitan Transportation Commission",
+      "title": "Financial Analyst/Accountant II",
+      "location": "San Francisco, CA",
+      "url": "https://www.governmentjobs.com/jobs/5551637-0/financial-analyst-accountant-ii",
+      "date_posted": "",
+      "salary": "$108,034.37 - $137,013.76 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-24T03:26:29.392205+00:00"
+    },
+    {
+      "company": "Superior Court of California, County of San Francisco",
+      "title": "Administrative Analyst III (374C) - Collaborative Justice Programs",
+      "location": "San Francisco, CA",
+      "url": "https://www.governmentjobs.com/jobs/5559228-0/administrative-analyst-iii-374c-collaborative-justice-programs",
+      "date_posted": "",
+      "salary": "$4,121.68 - $5,010.68 Biweekly",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-24T03:26:29.392208+00:00"
+    },
+    {
+      "company": "Los Angeles County Metropolitan Transportation Authority (CA)",
+      "title": "TEMPORARY ADMINISTRATIVE ANALYST (CONTRACT SERVICES)",
+      "location": "Los Angeles, CA",
+      "url": "https://www.governmentjobs.com/jobs/5559453-0/temporary-administrative-analyst-contract-services",
+      "date_posted": "",
+      "salary": "$67,329.60 - $100,942.40 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-24T03:26:29.392214+00:00"
+    },
+    {
+      "company": "East Bay Municipal Utility District",
+      "title": "Management Analyst II (Contract Equity)",
+      "location": "Oakland, CA",
+      "url": "https://www.governmentjobs.com/jobs/5554208-0/management-analyst-ii-contract-equity",
+      "date_posted": "",
+      "salary": "$139,080.00 - $161,016.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-24T03:26:29.392223+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Metropolitan Transportation Commission",
+      "title": "Financial Analyst/Accountant II",
+      "location": "San Francisco, CA",
+      "url": "https://www.governmentjobs.com/jobs/5551637-0/financial-analyst-accountant-ii",
+      "date_posted": "",
+      "salary": "$108,034.37 - $137,013.76 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-24T03:26:29.392205+00:00"
+    },
+    {
+      "company": "Superior Court of California, County of San Francisco",
+      "title": "Administrative Analyst III (374C) - Collaborative Justice Programs",
+      "location": "San Francisco, CA",
+      "url": "https://www.governmentjobs.com/jobs/5559228-0/administrative-analyst-iii-374c-collaborative-justice-programs",
+      "date_posted": "",
+      "salary": "$4,121.68 - $5,010.68 Biweekly",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-24T03:26:29.392208+00:00"
+    },
+    {
+      "company": "Los Angeles County Metropolitan Transportation Authority (CA)",
+      "title": "TEMPORARY ADMINISTRATIVE ANALYST (CONTRACT SERVICES)",
+      "location": "Los Angeles, CA",
+      "url": "https://www.governmentjobs.com/jobs/5559453-0/temporary-administrative-analyst-contract-services",
+      "date_posted": "",
+      "salary": "$67,329.60 - $100,942.40 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-24T03:26:29.392214+00:00"
+    },
+    {
+      "company": "East Bay Municipal Utility District",
+      "title": "Management Analyst II (Contract Equity)",
+      "location": "Oakland, CA",
+      "url": "https://www.governmentjobs.com/jobs/5554208-0/management-analyst-ii-contract-equity",
+      "date_posted": "",
+      "salary": "$139,080.00 - $161,016.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-24T03:26:29.392223+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
