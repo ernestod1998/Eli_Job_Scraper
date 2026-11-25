@@ -1,14 +1,46 @@
 {
-  "scraped_at": "2026-11-24 03:26 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": [],
+  "scraped_at": "2026-11-25 01:31 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Federal Emergency Management Agency",
+      "title": "Management and Program Analyst",
+      "location": "Oakland, California",
+      "url": "https://www.usajobs.gov/job/894151200",
+      "date_posted": "2026-11-24",
+      "salary": "Starting at $77,161 Per year (IC 9-12)",
+      "ats": "USAJOBS",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-25T01:31:57.244509+00:00"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Federal Emergency Management Agency",
+      "title": "Management and Program Analyst",
+      "location": "Oakland, California",
+      "url": "https://www.usajobs.gov/job/894151200",
+      "date_posted": "2026-11-24",
+      "salary": "Starting at $77,161 Per year (IC 9-12)",
+      "ats": "USAJOBS",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-25T01:31:57.244509+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 58,
+    "location": 60,
     "stale": 0
   }
 }
