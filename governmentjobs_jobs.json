@@ -1,968 +1,8 @@
 {
-  "scraped_at": "2026-11-24 03:26 UTC",
-  "total": 76,
+  "scraped_at": "2026-11-26 01:05 UTC",
+  "total": 15,
   "new_count": 4,
   "jobs": [
-    {
-      "company": "City of Rocklin (CA)",
-      "title": "Management Analyst (Human Resources)",
-      "location": "Rocklin City Hall, CA",
-      "url": "https://www.governmentjobs.com/jobs/5460818-0/management-analyst-human-resources",
-      "date_posted": "",
-      "salary": "$101,634.00 - $138,516.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-13T19:32:54.536564+00:00"
-    },
-    {
-      "company": "City of Sacramento",
-      "title": "Supervising Financial Analyst",
-      "location": "Sacramento, CA",
-      "url": "https://www.governmentjobs.com/jobs/5470091-0/supervising-financial-analyst",
-      "date_posted": "",
-      "salary": "$102,469.01 - $144,184.18 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-26T20:01:43.466987+00:00"
-    },
-    {
-      "company": "Santa Clarita Valley Water Agency",
-      "title": "Financial Analyst I",
-      "location": "Santa Clarita, CA",
-      "url": "https://www.governmentjobs.com/jobs/5469979-0/financial-analyst-i",
-      "date_posted": "",
-      "salary": "$121,284.84 - $130,623.96 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-21T21:14:01.720423+00:00"
-    },
-    {
-      "company": "City of San Jose",
-      "title": "Financial Analyst- Department of Finance (Debt Management)",
-      "location": "San Jose",
-      "url": "https://www.governmentjobs.com/jobs/5480346-0/financial-analyst-department-of-finance-debt-management",
-      "date_posted": "",
-      "salary": "$118,460.16 - $144,318.72 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-25T20:39:47.417353+00:00"
-    },
-    {
-      "company": "City of Belmont",
-      "title": "Budget Analyst (Management Analyst I/II)",
-      "location": "Belmont, CA",
-      "url": "https://www.governmentjobs.com/jobs/149607-1/budget-analyst-management-analyst-i-ii",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-02T21:26:36.728869+00:00"
-    },
-    {
-      "company": "City of Burbank",
-      "title": "ADMINISTRATIVE ANALYST I (M)",
-      "location": "Burbank, CA",
-      "url": "https://www.governmentjobs.com/jobs/5471303-0/administrative-analyst-i-m",
-      "date_posted": "",
-      "salary": "$80,472.60 - $105,821.56 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-18T19:46:40.564265+00:00"
-    },
-    {
-      "company": "Los Angeles County Metropolitan Transportation Authority (CA)",
-      "title": "TEMPORARY SENIOR ADMINISTRATIVE ANALYST (BUDGET & ADMINISTRATION)",
-      "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/5468168-0/temporary-senior-administrative-analyst-budget-administration",
-      "date_posted": "",
-      "salary": "$40.38 - $60.57 Hourly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-15T20:23:26.611849+00:00"
-    },
-    {
-      "company": "California State University, Fullerton",
-      "title": "Accounts Payable Analyst (Administrative Analyst/Specialist - Exempt II)",
-      "location": "Fullerton, CA",
-      "url": "https://www.governmentjobs.com/jobs/149528-1/accounts-payable-analyst-administrative-analyst-specialist-exempt-ii",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-24T20:40:28.780368+00:00"
-    },
-    {
-      "company": "San Jose State University",
-      "title": "Department Administrative Analyst",
-      "location": "San Jose, CA",
-      "url": "https://www.governmentjobs.com/jobs/149632-1/department-administrative-analyst",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-04T20:19:11.162315+00:00"
-    },
-    {
-      "company": "County of Marin",
-      "title": "Climate Adaptation and Finance Strategist (Administrative Analyst III)",
-      "location": "San Rafael, CA",
-      "url": "https://www.governmentjobs.com/jobs/5461066-0/climate-adaptation-and-finance-strategist-administrative-analyst-iii",
-      "date_posted": "",
-      "salary": "$130,936.00 - $158,225.60 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-20T19:35:01.945309+00:00"
-    },
-    {
-      "company": "Superior Court of California, County of Alameda",
-      "title": "Associate Fiscal Analyst",
-      "location": "Oakland, CA",
-      "url": "https://www.governmentjobs.com/jobs/149644-1/associate-fiscal-analyst",
-      "date_posted": "",
-      "salary": "$90,729.60 - $110,926.40 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-04T20:19:11.162316+00:00"
-    },
-    {
-      "company": "South Orange County Community College District",
-      "title": "Grants Analyst",
-      "location": "Mission Viejo, CA",
-      "url": "https://www.governmentjobs.com/jobs/149580-1/grants-analyst",
-      "date_posted": "",
-      "salary": "$7,931.00 - $11,214.00 Monthly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-28T22:41:30.310500+00:00"
-    },
-    {
-      "company": "South Orange County Community College District",
-      "title": "Grants Analyst - PT",
-      "location": "Mission Viejo, CA",
-      "url": "https://www.governmentjobs.com/jobs/149577-1/grants-analyst-pt",
-      "date_posted": "",
-      "salary": "$4,956.00 - $7,008.00 Monthly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-28T22:41:30.310501+00:00"
-    },
-    {
-      "company": "City of Sacramento",
-      "title": "Administrative Analyst (Logistics)",
-      "location": "Sacramento, CA",
-      "url": "https://www.governmentjobs.com/jobs/5474346-0/administrative-analyst-logistics",
-      "date_posted": "",
-      "salary": "$77,672.41 - $109,292.88 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-06T21:46:36.728358+00:00"
-    },
-    {
-      "company": "Los Angeles County Sanitation Districts",
-      "title": "Budget Analyst",
-      "location": "Whittier, CA",
-      "url": "https://www.governmentjobs.com/jobs/5483853-0/budget-analyst",
-      "date_posted": "",
-      "salary": "$8,798.00 - $10,931.00 Monthly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-06T21:46:36.728345+00:00"
-    },
-    {
-      "company": "County of Los Angeles",
-      "title": "HEALTH CARE FINANCIAL ANALYST - EMERGENCY APPOINTMENT (HOMELESSNESS)",
-      "location": "Los Angeles County, CA",
-      "url": "https://www.governmentjobs.com/jobs/5421564-0/health-care-financial-analyst-emergency-appointment-homelessness",
-      "date_posted": "",
-      "salary": "$76,615.68 - $103,240.32 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-22T20:21:43.931525+00:00"
-    },
-    {
-      "company": "City of Burbank",
-      "title": "ADMINISTRATIVE ANALYST II (Z)",
-      "location": "Burbank, CA",
-      "url": "https://www.governmentjobs.com/jobs/5483794-0/administrative-analyst-ii-z",
-      "date_posted": "",
-      "salary": "$89,422.58 - $117,590.72 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-02T21:26:36.728874+00:00"
-    },
-    {
-      "company": "City of Hermosa Beach",
-      "title": "Management Analyst",
-      "location": "City of Hermosa Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5469689-0/management-analyst",
-      "date_posted": "",
-      "salary": "$90,732.00 - $110,292.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-07T22:08:53.178792+00:00"
-    },
-    {
-      "company": "City of South Pasadena",
-      "title": "Senior Management Analyst",
-      "location": "South Pasadena, CA",
-      "url": "https://www.governmentjobs.com/jobs/5479019-0/senior-management-analyst",
-      "date_posted": "",
-      "salary": "$107,616.00 - $144,216.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-18T19:46:40.564276+00:00"
-    },
-    {
-      "company": "City of Sacramento",
-      "title": "Administrative Analyst (Fire Department)",
-      "location": "Sacramento, CA",
-      "url": "https://www.governmentjobs.com/jobs/5484300-0/administrative-analyst-fire-department",
-      "date_posted": "",
-      "salary": "$77,672.41 - $109,292.88 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-06T21:46:36.728361+00:00"
-    },
-    {
-      "company": "East Bay Regional Park District",
-      "title": "Administrative Analyst II",
-      "location": "Oakland, CA",
-      "url": "https://www.governmentjobs.com/jobs/5460823-0/administrative-analyst-ii",
-      "date_posted": "",
-      "salary": "$116,532.00 - $131,878.50 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-13T21:56:55.830552+00:00"
-    },
-    {
-      "company": "Central Basin Municipal Water District (CA)",
-      "title": "Management Analyst",
-      "location": "Cerritos, CA",
-      "url": "https://www.governmentjobs.com/jobs/150027-1/management-analyst",
-      "date_posted": "",
-      "salary": "$96,033.00 - $114,669.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-03T19:59:54.661382+00:00"
-    },
-    {
-      "company": "City of Rancho Cordova",
-      "title": "Management Analyst I/II",
-      "location": "Rancho Cordova, CA",
-      "url": "https://www.governmentjobs.com/jobs/5491917-0/management-analyst-i-ii",
-      "date_posted": "",
-      "salary": "$89,122.80 - $119,446.32 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-12T23:43:25.841462+00:00"
-    },
-    {
-      "company": "City of Burbank",
-      "title": "ADMINISTRATIVE ANALYST I (M)",
-      "location": "Burbank, CA",
-      "url": "https://www.governmentjobs.com/jobs/5366108-0/administrative-analyst-i-m",
-      "date_posted": "",
-      "salary": "$80,472.60 - $105,821.56 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-15T20:26:51.898567+00:00"
-    },
-    {
-      "company": "City of Anaheim",
-      "title": "Buyer I/II",
-      "location": "City of Anaheim, CA",
-      "url": "https://www.governmentjobs.com/jobs/5478155-0/buyer-i-ii",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-09-25T20:39:47.417388+00:00"
-    },
-    {
-      "company": "City of Mountain View (CA)",
-      "title": "Senior Financial Analyst",
-      "location": "Mountain View City Hall",
-      "url": "https://www.governmentjobs.com/jobs/5470204-0/senior-financial-analyst",
-      "date_posted": "",
-      "salary": "$126,037.60 - $189,056.40 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-05T23:19:27.926098+00:00"
-    },
-    {
-      "company": "Judicial Council of California",
-      "title": "Senior Fiscal Analyst (JO#6769)",
-      "location": "San Francisco, CA",
-      "url": "https://www.governmentjobs.com/jobs/151598-1/senior-fiscal-analyst-jo6769",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-19T21:39:05.989341+00:00"
-    },
-    {
-      "company": "City of Beverly Hills",
-      "title": "Management Analyst",
-      "location": "Beverly Hills City Hall, CA",
-      "url": "https://www.governmentjobs.com/jobs/5482631-0/management-analyst",
-      "date_posted": "",
-      "salary": "$95,422.44 - $118,551.36 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-14T20:50:33.834803+00:00"
-    },
-    {
-      "company": "Superior Court of California County of Los Angeles",
-      "title": "Financial Analyst",
-      "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/5495090-0/financial-analyst",
-      "date_posted": "",
-      "salary": "$76,804.32 - $106,342.92 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-18T19:33:12.707312+00:00"
-    },
-    {
-      "company": "City of Fullerton",
-      "title": "Administrative Analyst I/II",
-      "location": "City of Fullerton, CA",
-      "url": "https://www.governmentjobs.com/jobs/5498116-0/administrative-analyst-i-ii",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-16T20:03:20.814132+00:00"
-    },
-    {
-      "company": "City of Long Beach",
-      "title": "ASSISTANT ADMINISTRATIVE ANALYST II (NON-CAREER)",
-      "location": "City of Long Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5498010-0/assistant-administrative-analyst-ii-non-career",
-      "date_posted": "",
-      "salary": "$32.27 - $43.83 Hourly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-05T23:19:27.926123+00:00"
-    },
-    {
-      "company": "County of Santa Clara",
-      "title": "Budget Analyst",
-      "location": "San Jose Metropolitan Area, CA",
-      "url": "https://www.governmentjobs.com/jobs/5492557-0/budget-analyst",
-      "date_posted": "",
-      "salary": "$140,697.44 - $171,011.36 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-26T21:45:44.711645+00:00"
-    },
-    {
-      "company": "City of Alameda",
-      "title": "Part Time Budget Analyst",
-      "location": "City of Alameda (City Hall), CA",
-      "url": "https://www.governmentjobs.com/jobs/5497428-0/part-time-budget-analyst",
-      "date_posted": "",
-      "salary": "$35.26 - $52.08 Hourly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-20T20:45:38.958314+00:00"
-    },
-    {
-      "company": "The Metropolitan Water District of Southern California",
-      "title": "Administrative Analyst II (C)",
-      "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/151939-1/administrative-analyst-ii-c",
-      "date_posted": "",
-      "salary": "$48.38 - $63.75 Hourly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-29T21:58:36.924662+00:00"
-    },
-    {
-      "company": "City of Sacramento",
-      "title": "Administrative Analyst (Crime Analysis)",
-      "location": "Sacramento, CA",
-      "url": "https://www.governmentjobs.com/jobs/5500875-0/administrative-analyst-crime-analysis",
-      "date_posted": "",
-      "salary": "$77,672.41 - $109,292.88 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-23T20:32:41.032495+00:00"
-    },
-    {
-      "company": "City of Elk Grove",
-      "title": "Management Analyst I/II",
-      "location": "Elk Grove City Hall, CA",
-      "url": "https://www.governmentjobs.com/jobs/5509981-0/management-analyst-i-ii",
-      "date_posted": "",
-      "salary": "$83,570.00 - $123,753.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-28T21:48:05.187151+00:00"
-    },
-    {
-      "company": "City of Pasadena",
-      "title": "Management Analyst III (Transportation)",
-      "location": "City of Pasadena, CA",
-      "url": "https://www.governmentjobs.com/jobs/5509863-0/management-analyst-iii-transportation",
-      "date_posted": "",
-      "salary": "$97,269.00 - $121,586.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-22T20:44:35.780052+00:00"
-    },
-    {
-      "company": "California State University, Fullerton",
-      "title": "Project Specialist (Administrative Analyst/Specialist - Exempt II)",
-      "location": "Fullerton, CA",
-      "url": "https://www.governmentjobs.com/jobs/151916-1/project-specialist-administrative-analyst-specialist-exempt-ii",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-22T20:44:35.780036+00:00"
-    },
-    {
-      "company": "City of Livermore",
-      "title": "Senior Budget Analyst",
-      "location": "Livermore, CA",
-      "url": "https://www.governmentjobs.com/jobs/5512223-0/senior-budget-analyst",
-      "date_posted": "",
-      "salary": "$11,491.86 - $14,364.83 Monthly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-21T20:48:11.525750+00:00"
-    },
-    {
-      "company": "City of Folsom",
-      "title": "Principal Budget Analyst",
-      "location": "Folsom, CA",
-      "url": "https://www.governmentjobs.com/jobs/5391616-0/principal-budget-analyst",
-      "date_posted": "",
-      "salary": "$124,057.66 - $157,152.53 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-21T20:48:11.525751+00:00"
-    },
-    {
-      "company": "CalOptima",
-      "title": "Financial Analyst I, Budgeting",
-      "location": "Orange, CA",
-      "url": "https://www.governmentjobs.com/jobs/152092-1/financial-analyst-i-budgeting",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-27T21:29:30.915823+00:00"
-    },
-    {
-      "company": "Orange County Transportation Authority",
-      "title": "Contract Administrator Senior",
-      "location": "Orange, CA",
-      "url": "https://www.governmentjobs.com/jobs/152032-1/contract-administrator-senior",
-      "date_posted": "",
-      "salary": "$101,275.20 - $139,339.20 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-31T20:35:35.653310+00:00"
-    },
-    {
-      "company": "City of San Jose",
-      "title": "Analyst I/II (Budget Analyst) - City Manager's Budget Office",
-      "location": "San Jose",
-      "url": "https://www.governmentjobs.com/jobs/5514840-0/analyst-i-ii-budget-analyst-city-managers-budget-office",
-      "date_posted": "",
-      "salary": "$92,994.72 - $123,330.48 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-27T21:29:30.915825+00:00"
-    },
-    {
-      "company": "Los Angeles County Metropolitan Transportation Authority (CA)",
-      "title": "ADMINISTRATIVE ANALYST",
-      "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/5514817-0/administrative-analyst",
-      "date_posted": "",
-      "salary": "$67,329.60 - $100,942.40 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-19T21:39:05.989321+00:00"
-    },
-    {
-      "company": "CalOptima",
-      "title": "Financial Analyst III (Financial Reporting)",
-      "location": "Orange, CA",
-      "url": "https://www.governmentjobs.com/jobs/152171-1/financial-analyst-iii-financial-reporting",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-27T21:29:30.915820+00:00"
-    },
-    {
-      "company": "City of Sacramento",
-      "title": "Administrative Analyst (Financial Analyst)",
-      "location": "Sacramento, CA",
-      "url": "https://www.governmentjobs.com/jobs/5508693-0/administrative-analyst-financial-analyst",
-      "date_posted": "",
-      "salary": "$77,672.41 - $109,292.88 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-19T21:39:05.989316+00:00"
-    },
-    {
-      "company": "City of Sacramento",
-      "title": "Administrative Analyst (Architecture & Engineering)",
-      "location": "Sacramento, CA",
-      "url": "https://www.governmentjobs.com/jobs/5507821-0/administrative-analyst-architecture-engineering",
-      "date_posted": "",
-      "salary": "$77,672.41 - $109,292.88 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-30T21:39:55.901623+00:00"
-    },
-    {
-      "company": "California State University, Fullerton",
-      "title": "Workforce Operations Analyst (Administrative Analyst/Specialist Exempt-II)",
-      "location": "Fullerton, CA",
-      "url": "https://www.governmentjobs.com/jobs/152221-1/workforce-operations-analyst-administrative-analyst-specialist-exempt-ii",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-29T21:58:36.924668+00:00"
-    },
-    {
-      "company": "City of Calabasas",
-      "title": "Management Analyst",
-      "location": "Calabasas, CA 91302",
-      "url": "https://www.governmentjobs.com/jobs/5520173-0/management-analyst",
-      "date_posted": "",
-      "salary": "$101,649.86 - $126,946.82 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-28T21:48:05.187149+00:00"
-    },
-    {
-      "company": "San Jose State University",
-      "title": "Administrative Analyst - TVFSON",
-      "location": "San Jose, CA",
-      "url": "https://www.governmentjobs.com/jobs/152304-1/administrative-analyst-tvfson",
-      "date_posted": "",
-      "salary": "$5,513.00 - $5,967.00 Monthly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-08T21:19:18.386435+00:00"
-    },
-    {
-      "company": "City of Fremont",
-      "title": "Administrative Analyst (Council Aide)",
-      "location": "Fremont, CA",
-      "url": "https://www.governmentjobs.com/jobs/5521793-0/administrative-analyst-council-aide",
-      "date_posted": "",
-      "salary": "$92,917.96 - $123,045.84 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-08T21:19:18.386416+00:00"
-    },
-    {
-      "company": "City of San Ramon",
-      "title": "Administrative Analyst - Budget & Purchasing",
-      "location": "San Ramon, CA",
-      "url": "https://www.governmentjobs.com/jobs/5521328-0/administrative-analyst-budget-purchasing",
-      "date_posted": "",
-      "salary": "$107,746.67 - $143,626.47 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-03T22:24:11.928795+00:00"
-    },
-    {
-      "company": "City of Signal Hill",
-      "title": "MANAGEMENT ANALYST - FINANCE",
-      "location": "Signal Hill, CA",
-      "url": "https://www.governmentjobs.com/jobs/5509362-0/management-analyst-finance",
-      "date_posted": "",
-      "salary": "$86,394.32 - $110,263.49 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-10T00:47:23.026401+00:00"
-    },
-    {
-      "company": "County of Los Angeles",
-      "title": "MANAGEMENT ANALYST - FIRE EMERGENCY",
-      "location": "Los Angeles County, CA",
-      "url": "https://www.governmentjobs.com/jobs/5103004-0/management-analyst-fire-emergency",
-      "date_posted": "",
-      "salary": "$75,860.88 - $102,219.36 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-28T21:48:05.187154+00:00"
-    },
-    {
-      "company": "Los Angeles County Metropolitan Transportation Authority (CA)",
-      "title": "ADMINISTRATIVE ANALYST (COMMUNICATIONS)",
-      "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/5522925-0/administrative-analyst-communications",
-      "date_posted": "",
-      "salary": "$67,329.60 - $100,942.40 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-10-26T21:45:44.711649+00:00"
-    },
-    {
-      "company": "City of South San Francisco",
-      "title": "Financial Analyst I",
-      "location": "South San Francisco, CA",
-      "url": "https://www.governmentjobs.com/jobs/152730-1/financial-analyst-i",
-      "date_posted": "",
-      "salary": "$109,033.00 - $132,516.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-06T22:15:45.913784+00:00"
-    },
-    {
-      "company": "County of Marin",
-      "title": "Economic Vitality Analyst (Administrative Analyst III)",
-      "location": "San Rafael, CA",
-      "url": "https://www.governmentjobs.com/jobs/5528518-0/economic-vitality-analyst-administrative-analyst-iii",
-      "date_posted": "",
-      "salary": "$130,936.00 - $158,225.60 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-17T00:54:25.490589+00:00"
-    },
-    {
-      "company": "Southern California Association of Governments",
-      "title": "Budget & Grants Analyst II (Contracts & Grants) - Limited-Term",
-      "location": "Hybrid; Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/5531134-0/budget-grants-analyst-ii-contracts-grants-limited-term",
-      "date_posted": "",
-      "salary": "$94,681.60 - $127,836.80 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-17T00:54:25.490579+00:00"
-    },
-    {
-      "company": "City of Compton",
-      "title": "Financial Analyst",
-      "location": "Compton, CA",
-      "url": "https://www.governmentjobs.com/jobs/5528681-0/financial-analyst",
-      "date_posted": "",
-      "salary": "$90,751.50 - $106,399.20 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-08T21:19:18.386400+00:00"
-    },
-    {
-      "company": "Marin County Transit District",
-      "title": "Administrative Analyst",
-      "location": "San Rafael, CA",
-      "url": "https://www.governmentjobs.com/jobs/152962-1/administrative-analyst",
-      "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-07T21:00:48.156838+00:00"
-    },
-    {
-      "company": "City of Newport Beach",
-      "title": "SENIOR MANAGEMENT ANALYST",
-      "location": "Newport Beach, CA",
-      "url": "https://www.governmentjobs.com/jobs/5525038-0/senior-management-analyst",
-      "date_posted": "",
-      "salary": "$8,806.29 - $13,014.11 Monthly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-04T22:47:33.945597+00:00"
-    },
-    {
-      "company": "Housing Authority of the City of Los Angeles",
-      "title": "Administrative Analyst I",
-      "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/5544682-0/administrative-analyst-i",
-      "date_posted": "",
-      "salary": "$79,726.40 - $110,032.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-21T22:17:01.117943+00:00"
-    },
-    {
-      "company": "City of Santa Clarita",
-      "title": "Administrative Analyst, Training, Development, and Engagement Programs",
-      "location": "Santa Clarita, CA",
-      "url": "https://www.governmentjobs.com/jobs/5544947-0/administrative-analyst-training-development-and-engagement-programs",
-      "date_posted": "",
-      "salary": "$45.70 - $55.54 Hourly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-24T03:26:29.392215+00:00"
-    },
-    {
-      "company": "Superior Court, County of Santa Clara",
-      "title": "Management Analyst/Senior Management Analyst (Training & Development Analyst)",
-      "location": "County of Santa Clara, CA",
-      "url": "https://www.governmentjobs.com/jobs/5539255-0/management-analyst-senior-management-analyst-training-development-analyst",
-      "date_posted": "",
-      "salary": "$92,394.86 - $137,887.94 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-22T22:35:01.212361+00:00"
-    },
     {
       "company": "City of Sacramento",
       "title": "Supervising Financial Analyst",
@@ -976,37 +16,52 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392194+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312406+00:00"
     },
     {
-      "company": "County of San Mateo",
-      "title": "Procurement and Contract Administrator I/II - Human Services Agency (Open and Promotional)",
-      "location": "County of San Mateo, CA",
-      "url": "https://www.governmentjobs.com/jobs/5544536-0/procurement-and-contract-administrator-i-ii-human-services-agency-open-and-pro",
+      "company": "Metropolitan Transportation Commission",
+      "title": "Financial Analyst/Accountant II",
+      "location": "San Francisco, CA",
+      "url": "https://www.governmentjobs.com/jobs/5551637-0/financial-analyst-accountant-ii",
       "date_posted": "",
-      "salary": "$7,817.33 - $11,466.00 Monthly",
+      "salary": "$108,034.37 - $137,013.76 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-15T21:59:06.526995+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312420+00:00"
     },
     {
-      "company": "City of Rocklin (CA)",
-      "title": "Management Analyst (Human Resources)",
-      "location": "Rocklin City Hall, CA",
-      "url": "https://www.governmentjobs.com/jobs/5548842-0/management-analyst-human-resources",
+      "company": "County of Santa Clara",
+      "title": "Associate Budget Analyst",
+      "location": "San Jose Metropolitan Area, CA",
+      "url": "https://www.governmentjobs.com/jobs/5518077-0/associate-budget-analyst",
       "date_posted": "",
-      "salary": "$101,634.00 - $138,516.00 Annually",
+      "salary": "$107,032.64 - $130,122.72 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-26T01:05:37.312422+00:00"
+    },
+    {
+      "company": "Superior Court of California, County of San Francisco",
+      "title": "Administrative Analyst III (374C) - Collaborative Justice Programs",
+      "location": "San Francisco, CA",
+      "url": "https://www.governmentjobs.com/jobs/5559228-0/administrative-analyst-iii-374c-collaborative-justice-programs",
+      "date_posted": "",
+      "salary": "$4,121.68 - $5,010.68 Biweekly",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392221+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312424+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1021,7 +76,22 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392211+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312425+00:00"
+    },
+    {
+      "company": "The Metropolitan Water District of Southern California",
+      "title": "Senior Administrative Analyst (Cybersecurity Policy/3rd Party Risk Analyst)",
+      "location": "Los Angeles, CA",
+      "url": "https://www.governmentjobs.com/jobs/154070-1/senior-administrative-analyst-cybersecurity-policy-3rd-party-risk-analyst",
+      "date_posted": "",
+      "salary": "$58.62 - $77.13 Hourly",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-26T01:05:37.312427+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1036,7 +106,22 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392212+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312428+00:00"
+    },
+    {
+      "company": "City of Santa Clarita",
+      "title": "Administrative Analyst, Training, Development, and Engagement Programs",
+      "location": "Santa Clarita, CA",
+      "url": "https://www.governmentjobs.com/jobs/5544947-0/administrative-analyst-training-development-and-engagement-programs",
+      "date_posted": "",
+      "salary": "$45.70 - $55.54 Hourly",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-26T01:05:37.312429+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -1051,7 +136,22 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392217+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312431+00:00"
+    },
+    {
+      "company": "City of Westminster",
+      "title": "Management Analyst",
+      "location": "City of Westminster, CA",
+      "url": "https://www.governmentjobs.com/jobs/5561656-0/management-analyst",
+      "date_posted": "",
+      "salary": "$84,177.60 - $107,432.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-26T01:05:37.312432+00:00"
     },
     {
       "company": "City of Folsom",
@@ -1066,7 +166,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392218+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312433+00:00"
     },
     {
       "company": "City of Monrovia",
@@ -1081,52 +181,22 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392220+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312434+00:00"
     },
     {
-      "company": "Metropolitan Transportation Commission",
-      "title": "Financial Analyst/Accountant II",
-      "location": "San Francisco, CA",
-      "url": "https://www.governmentjobs.com/jobs/5551637-0/financial-analyst-accountant-ii",
+      "company": "City of Rocklin (CA)",
+      "title": "Management Analyst (Human Resources)",
+      "location": "Rocklin City Hall, CA",
+      "url": "https://www.governmentjobs.com/jobs/5548842-0/management-analyst-human-resources",
       "date_posted": "",
-      "salary": "$108,034.37 - $137,013.76 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-24T03:26:29.392205+00:00"
-    },
-    {
-      "company": "Superior Court of California, County of San Francisco",
-      "title": "Administrative Analyst III (374C) - Collaborative Justice Programs",
-      "location": "San Francisco, CA",
-      "url": "https://www.governmentjobs.com/jobs/5559228-0/administrative-analyst-iii-374c-collaborative-justice-programs",
-      "date_posted": "",
-      "salary": "$4,121.68 - $5,010.68 Biweekly",
+      "salary": "$101,634.00 - $138,516.00 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392208+00:00"
-    },
-    {
-      "company": "Los Angeles County Metropolitan Transportation Authority (CA)",
-      "title": "TEMPORARY ADMINISTRATIVE ANALYST (CONTRACT SERVICES)",
-      "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/5559453-0/temporary-administrative-analyst-contract-services",
-      "date_posted": "",
-      "salary": "$67,329.60 - $100,942.40 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-24T03:26:29.392214+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312440+00:00"
     },
     {
       "company": "East Bay Municipal Utility District",
@@ -1141,69 +211,84 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392223+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312441+00:00"
+    },
+    {
+      "company": "Transportation Corridor Agencies",
+      "title": "Contract Administrator",
+      "location": "Irvine, CA",
+      "url": "https://www.governmentjobs.com/jobs/154019-1/contract-administrator",
+      "date_posted": "",
+      "salary": "$86,129.00 - $120,580.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-26T01:05:37.312443+00:00"
     }
   ],
   "new_jobs": [
     {
-      "company": "Metropolitan Transportation Commission",
-      "title": "Financial Analyst/Accountant II",
-      "location": "San Francisco, CA",
-      "url": "https://www.governmentjobs.com/jobs/5551637-0/financial-analyst-accountant-ii",
+      "company": "County of Santa Clara",
+      "title": "Associate Budget Analyst",
+      "location": "San Jose Metropolitan Area, CA",
+      "url": "https://www.governmentjobs.com/jobs/5518077-0/associate-budget-analyst",
       "date_posted": "",
-      "salary": "$108,034.37 - $137,013.76 Annually",
+      "salary": "$107,032.64 - $130,122.72 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392205+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312422+00:00"
     },
     {
-      "company": "Superior Court of California, County of San Francisco",
-      "title": "Administrative Analyst III (374C) - Collaborative Justice Programs",
-      "location": "San Francisco, CA",
-      "url": "https://www.governmentjobs.com/jobs/5559228-0/administrative-analyst-iii-374c-collaborative-justice-programs",
-      "date_posted": "",
-      "salary": "$4,121.68 - $5,010.68 Biweekly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-24T03:26:29.392208+00:00"
-    },
-    {
-      "company": "Los Angeles County Metropolitan Transportation Authority (CA)",
-      "title": "TEMPORARY ADMINISTRATIVE ANALYST (CONTRACT SERVICES)",
+      "company": "The Metropolitan Water District of Southern California",
+      "title": "Senior Administrative Analyst (Cybersecurity Policy/3rd Party Risk Analyst)",
       "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/5559453-0/temporary-administrative-analyst-contract-services",
+      "url": "https://www.governmentjobs.com/jobs/154070-1/senior-administrative-analyst-cybersecurity-policy-3rd-party-risk-analyst",
       "date_posted": "",
-      "salary": "$67,329.60 - $100,942.40 Annually",
+      "salary": "$58.62 - $77.13 Hourly",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392214+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312427+00:00"
     },
     {
-      "company": "East Bay Municipal Utility District",
-      "title": "Management Analyst II (Contract Equity)",
-      "location": "Oakland, CA",
-      "url": "https://www.governmentjobs.com/jobs/5554208-0/management-analyst-ii-contract-equity",
+      "company": "City of Westminster",
+      "title": "Management Analyst",
+      "location": "City of Westminster, CA",
+      "url": "https://www.governmentjobs.com/jobs/5561656-0/management-analyst",
       "date_posted": "",
-      "salary": "$139,080.00 - $161,016.00 Annually",
+      "salary": "$84,177.60 - $107,432.00 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-24T03:26:29.392223+00:00"
+      "last_observed_at": "2026-11-26T01:05:37.312432+00:00"
+    },
+    {
+      "company": "Transportation Corridor Agencies",
+      "title": "Contract Administrator",
+      "location": "Irvine, CA",
+      "url": "https://www.governmentjobs.com/jobs/154019-1/contract-administrator",
+      "date_posted": "",
+      "salary": "$86,129.00 - $120,580.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-11-26T01:05:37.312443+00:00"
     }
   ],
   "filter_stats": {
