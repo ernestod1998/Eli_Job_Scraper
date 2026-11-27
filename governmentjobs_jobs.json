@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-26 01:05 UTC",
+  "scraped_at": "2026-11-27 01:06 UTC",
   "total": 15,
-  "new_count": 4,
+  "new_count": 0,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -16,7 +16,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312406+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557496+00:00"
     },
     {
       "company": "Metropolitan Transportation Commission",
@@ -31,7 +31,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312420+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557509+00:00"
     },
     {
       "company": "County of Santa Clara",
@@ -46,7 +46,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312422+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557512+00:00"
     },
     {
       "company": "Superior Court of California, County of San Francisco",
@@ -61,7 +61,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312424+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557514+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -76,7 +76,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312425+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557516+00:00"
     },
     {
       "company": "The Metropolitan Water District of Southern California",
@@ -91,7 +91,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312427+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557518+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -106,7 +106,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312428+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557520+00:00"
     },
     {
       "company": "City of Santa Clarita",
@@ -121,7 +121,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312429+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557522+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -136,7 +136,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312431+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557523+00:00"
     },
     {
       "company": "City of Westminster",
@@ -151,7 +151,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312432+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557525+00:00"
     },
     {
       "company": "City of Folsom",
@@ -166,7 +166,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312433+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557526+00:00"
     },
     {
       "company": "City of Monrovia",
@@ -181,7 +181,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312434+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557528+00:00"
     },
     {
       "company": "City of Rocklin (CA)",
@@ -196,7 +196,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312440+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557534+00:00"
     },
     {
       "company": "East Bay Municipal Utility District",
@@ -211,7 +211,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:05:37.312441+00:00"
+      "last_observed_at": "2026-11-27T01:06:34.557536+00:00"
     },
     {
       "company": "Transportation Corridor Agencies",
@@ -229,68 +229,7 @@
       "last_observed_at": "2026-11-26T01:05:37.312443+00:00"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "County of Santa Clara",
-      "title": "Associate Budget Analyst",
-      "location": "San Jose Metropolitan Area, CA",
-      "url": "https://www.governmentjobs.com/jobs/5518077-0/associate-budget-analyst",
-      "date_posted": "",
-      "salary": "$107,032.64 - $130,122.72 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-26T01:05:37.312422+00:00"
-    },
-    {
-      "company": "The Metropolitan Water District of Southern California",
-      "title": "Senior Administrative Analyst (Cybersecurity Policy/3rd Party Risk Analyst)",
-      "location": "Los Angeles, CA",
-      "url": "https://www.governmentjobs.com/jobs/154070-1/senior-administrative-analyst-cybersecurity-policy-3rd-party-risk-analyst",
-      "date_posted": "",
-      "salary": "$58.62 - $77.13 Hourly",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-26T01:05:37.312427+00:00"
-    },
-    {
-      "company": "City of Westminster",
-      "title": "Management Analyst",
-      "location": "City of Westminster, CA",
-      "url": "https://www.governmentjobs.com/jobs/5561656-0/management-analyst",
-      "date_posted": "",
-      "salary": "$84,177.60 - $107,432.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-26T01:05:37.312432+00:00"
-    },
-    {
-      "company": "Transportation Corridor Agencies",
-      "title": "Contract Administrator",
-      "location": "Irvine, CA",
-      "url": "https://www.governmentjobs.com/jobs/154019-1/contract-administrator",
-      "date_posted": "",
-      "salary": "$86,129.00 - $120,580.00 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-26T01:05:37.312443+00:00"
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,

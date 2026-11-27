@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-26 01:06 UTC",
+  "scraped_at": "2026-11-27 01:07 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Department of Transportation",
@@ -16,31 +16,15 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-26T01:06:11.303797+00:00"
+      "last_observed_at": "2026-11-27T01:07:13.523838+00:00"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Department of Transportation",
-      "title": "Permits Program Administrative Analyst",
-      "location": "Los Angeles County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541077",
-      "date_posted": "2026-11-25",
-      "salary": "$3861.00 - $6276.00",
-      "ats": "CalCareers",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-11-26T01:06:11.303797+00:00"
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 26,
+    "location": 25,
     "stale": 0
   }
 }
