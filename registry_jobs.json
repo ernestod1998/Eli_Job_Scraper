@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-29 23:12 UTC",
-  "total": 2,
-  "new_count": 0,
+  "scraped_at": "2026-12-01 07:47 UTC",
+  "total": 3,
+  "new_count": 1,
   "jobs": [
     {
       "company": "ICF International",
@@ -15,7 +15,7 @@
       ],
       "california_eligibility": "local",
       "role_fit": "matched",
-      "last_observed_at": "2026-11-29T23:12:54.396048+00:00"
+      "last_observed_at": "2026-12-01T07:47:08.417783+00:00"
     },
     {
       "company": "Robert Half",
@@ -29,10 +29,39 @@
       ],
       "california_eligibility": "local",
       "role_fit": "matched",
-      "last_observed_at": "2026-11-29T23:12:54.396055+00:00"
+      "last_observed_at": "2026-12-01T07:47:08.417791+00:00"
+    },
+    {
+      "company": "Robert Half",
+      "title": "Compliance Analyst II - Enterprise Accounts",
+      "location": "SAN RAMON",
+      "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Compliance-Analyst-II---Enterprise-Accounts_JR-262333",
+      "date_posted": "Posted Today",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ],
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "last_observed_at": "2026-12-01T07:47:08.417793+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Robert Half",
+      "title": "Compliance Analyst II - Enterprise Accounts",
+      "location": "SAN RAMON",
+      "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Compliance-Analyst-II---Enterprise-Accounts_JR-262333",
+      "date_posted": "Posted Today",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ],
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "last_observed_at": "2026-12-01T07:47:08.417793+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
