@@ -1,8 +1,23 @@
 {
-  "scraped_at": "2026-12-01 07:47 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-02 14:32 UTC",
+  "total": 2,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "Customs and Border Protection",
+      "title": "Budget Analyst",
+      "location": "Aliso Viejo, California",
+      "url": "https://www.usajobs.gov/job/894650900",
+      "date_posted": "2026-12-01",
+      "salary": "Starting at $106,437 Per year (GS 13)",
+      "ats": "USAJOBS",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-02T14:32:01.358292+00:00"
+    },
     {
       "company": "Federal Emergency Management Agency",
       "title": "Management and Program Analyst",
@@ -16,15 +31,31 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:47:13.322891+00:00"
+      "last_observed_at": "2026-12-02T14:32:01.358304+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Customs and Border Protection",
+      "title": "Budget Analyst",
+      "location": "Aliso Viejo, California",
+      "url": "https://www.usajobs.gov/job/894650900",
+      "date_posted": "2026-12-01",
+      "salary": "Starting at $106,437 Per year (GS 13)",
+      "ats": "USAJOBS",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-02T14:32:01.358292+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 51,
+    "location": 57,
     "stale": 0
   }
 }

@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-01 07:48 UTC",
-  "total": 16,
+  "scraped_at": "2026-12-02 14:32 UTC",
+  "total": 17,
   "new_count": 1,
   "jobs": [
     {
@@ -16,7 +16,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130780+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465821+00:00"
     },
     {
       "company": "Metropolitan Transportation Commission",
@@ -46,7 +46,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130793+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465844+00:00"
     },
     {
       "company": "Superior Court of California, County of San Francisco",
@@ -61,7 +61,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130799+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465846+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -76,7 +76,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130801+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465848+00:00"
     },
     {
       "company": "The Metropolitan Water District of Southern California",
@@ -91,7 +91,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130803+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465850+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -106,7 +106,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130804+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465852+00:00"
     },
     {
       "company": "City of Santa Clarita",
@@ -136,7 +136,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130805+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465854+00:00"
     },
     {
       "company": "City of Westminster",
@@ -151,7 +151,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-29T23:14:15.297261+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465855+00:00"
     },
     {
       "company": "City of Folsom",
@@ -181,7 +181,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-29T23:14:15.297264+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465857+00:00"
     },
     {
       "company": "City of Rocklin (CA)",
@@ -196,7 +196,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-29T23:14:15.297270+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465858+00:00"
     },
     {
       "company": "East Bay Municipal Utility District",
@@ -211,7 +211,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130810+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465860+00:00"
     },
     {
       "company": "Transportation Corridor Agencies",
@@ -241,24 +241,39 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130807+00:00"
-    }
-  ],
-  "new_jobs": [
+      "last_observed_at": "2026-12-02T14:32:51.465866+00:00"
+    },
     {
-      "company": "Marin Transit",
-      "title": "Senior Procurement and Contracts Analyst",
-      "location": "San Rafael, CA",
-      "url": "https://www.governmentjobs.com/jobs/154113-1/senior-procurement-and-contracts-analyst",
+      "company": "City of Sacramento",
+      "title": "Senior Budget Analyst",
+      "location": "Sacramento, CA",
+      "url": "https://www.governmentjobs.com/jobs/5559445-0/senior-budget-analyst",
       "date_posted": "",
-      "salary": "$116,249.00 - $156,965.00 Annually",
+      "salary": "$93,153.64 - $131,076.53 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:48:14.130807+00:00"
+      "last_observed_at": "2026-12-02T14:32:51.465841+00:00"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "City of Sacramento",
+      "title": "Senior Budget Analyst",
+      "location": "Sacramento, CA",
+      "url": "https://www.governmentjobs.com/jobs/5559445-0/senior-budget-analyst",
+      "date_posted": "",
+      "salary": "$93,153.64 - $131,076.53 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-02T14:32:51.465841+00:00"
     }
   ],
   "filter_stats": {
