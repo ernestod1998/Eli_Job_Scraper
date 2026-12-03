@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-02 14:32 UTC",
-  "total": 17,
-  "new_count": 1,
+  "scraped_at": "2026-12-03 18:54 UTC",
+  "total": 20,
+  "new_count": 3,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -16,7 +16,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465821+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479419+00:00"
     },
     {
       "company": "Metropolitan Transportation Commission",
@@ -46,7 +46,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465844+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479435+00:00"
     },
     {
       "company": "Superior Court of California, County of San Francisco",
@@ -61,7 +61,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465846+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479437+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -76,7 +76,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465848+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479438+00:00"
     },
     {
       "company": "The Metropolitan Water District of Southern California",
@@ -91,7 +91,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465850+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479440+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -106,7 +106,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465852+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479441+00:00"
     },
     {
       "company": "City of Santa Clarita",
@@ -136,7 +136,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465854+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479446+00:00"
     },
     {
       "company": "City of Westminster",
@@ -151,7 +151,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465855+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479449+00:00"
     },
     {
       "company": "City of Folsom",
@@ -181,7 +181,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465857+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479455+00:00"
     },
     {
       "company": "City of Rocklin (CA)",
@@ -211,7 +211,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465860+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479456+00:00"
     },
     {
       "company": "Transportation Corridor Agencies",
@@ -256,24 +256,99 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465841+00:00"
-    }
-  ],
-  "new_jobs": [
+      "last_observed_at": "2026-12-03T18:54:22.479432+00:00"
+    },
     {
-      "company": "City of Sacramento",
-      "title": "Senior Budget Analyst",
-      "location": "Sacramento, CA",
-      "url": "https://www.governmentjobs.com/jobs/5559445-0/senior-budget-analyst",
+      "company": "City of Carson",
+      "title": "Principal Administrative Analyst",
+      "location": "CITY OF CARSON, CA",
+      "url": "https://www.governmentjobs.com/jobs/5566159-0/principal-administrative-analyst",
       "date_posted": "",
-      "salary": "$93,153.64 - $131,076.53 Annually",
+      "salary": "$112,528.00 - $143,624.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-03T18:54:22.479443+00:00"
+    },
+    {
+      "company": "City of Milpitas",
+      "title": "Senior Administrative Analyst (Land Management System)",
+      "location": "City of Milpitas, CA",
+      "url": "https://www.governmentjobs.com/jobs/5473990-0/senior-administrative-analyst-land-management-system",
+      "date_posted": "",
+      "salary": "$121,201.08 - $159,543.28 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-03T18:54:22.479444+00:00"
+    },
+    {
+      "company": "LACERA",
+      "title": "Finance Analyst III, LACERA",
+      "location": "Pasadena, CA",
+      "url": "https://www.governmentjobs.com/jobs/5544818-0/finance-analyst-iii-lacera",
+      "date_posted": "",
+      "salary": "$200,912.28 - $304,097.04 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:51.465841+00:00"
+      "last_observed_at": "2026-12-03T18:54:22.479447+00:00"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "City of Carson",
+      "title": "Principal Administrative Analyst",
+      "location": "CITY OF CARSON, CA",
+      "url": "https://www.governmentjobs.com/jobs/5566159-0/principal-administrative-analyst",
+      "date_posted": "",
+      "salary": "$112,528.00 - $143,624.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-03T18:54:22.479443+00:00"
+    },
+    {
+      "company": "City of Milpitas",
+      "title": "Senior Administrative Analyst (Land Management System)",
+      "location": "City of Milpitas, CA",
+      "url": "https://www.governmentjobs.com/jobs/5473990-0/senior-administrative-analyst-land-management-system",
+      "date_posted": "",
+      "salary": "$121,201.08 - $159,543.28 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-03T18:54:22.479444+00:00"
+    },
+    {
+      "company": "LACERA",
+      "title": "Finance Analyst III, LACERA",
+      "location": "Pasadena, CA",
+      "url": "https://www.governmentjobs.com/jobs/5544818-0/finance-analyst-iii-lacera",
+      "date_posted": "",
+      "salary": "$200,912.28 - $304,097.04 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-03T18:54:22.479447+00:00"
     }
   ],
   "filter_stats": {

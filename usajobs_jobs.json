@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-02 14:32 UTC",
-  "total": 2,
-  "new_count": 1,
+  "scraped_at": "2026-12-03 18:53 UTC",
+  "total": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Customs and Border Protection",
@@ -16,46 +16,15 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:32:01.358292+00:00"
-    },
-    {
-      "company": "Federal Emergency Management Agency",
-      "title": "Management and Program Analyst",
-      "location": "Oakland, California",
-      "url": "https://www.usajobs.gov/job/894151200",
-      "date_posted": "2026-11-24",
-      "salary": "Starting at $77,161 Per year (IC 9-12)",
-      "ats": "USAJOBS",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-02T14:32:01.358304+00:00"
+      "last_observed_at": "2026-12-03T18:53:33.611423+00:00"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Customs and Border Protection",
-      "title": "Budget Analyst",
-      "location": "Aliso Viejo, California",
-      "url": "https://www.usajobs.gov/job/894650900",
-      "date_posted": "2026-12-01",
-      "salary": "Starting at $106,437 Per year (GS 13)",
-      "ats": "USAJOBS",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-02T14:32:01.358292+00:00"
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 57,
+    "location": 55,
     "stale": 0
   }
 }

@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-02 14:34 UTC",
-  "total": 1,
+  "scraped_at": "2026-12-03 18:55 UTC",
+  "total": 2,
   "new_count": 0,
   "jobs": [
     {
@@ -16,7 +16,22 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-02T14:34:18.299657+00:00"
+      "last_observed_at": "2026-12-03T18:55:09.639078+00:00"
+    },
+    {
+      "company": "Department of Industrial Relations",
+      "title": "Labor Compliance Analyst",
+      "location": "Los Angeles County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541662",
+      "date_posted": "2026-12-03",
+      "salary": "$3861.00 - $6276.00",
+      "ats": "CalCareers",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-03T18:55:09.639089+00:00"
     }
   ],
   "new_jobs": [],
@@ -24,7 +39,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 24,
+    "location": 22,
     "stale": 0
   }
 }
