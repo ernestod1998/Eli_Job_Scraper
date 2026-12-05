@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-04 23:59 UTC",
+  "scraped_at": "2026-12-05 23:19 UTC",
   "total": 4,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "ICF International",
@@ -60,22 +60,7 @@
       "last_observed_at": "2026-12-04T23:59:47.545160+00:00"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Robert Half",
-      "title": "Change Management Analyst IV",
-      "location": "SAN RAMON",
-      "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Change-Management-Analyst-IV_JR-262376",
-      "date_posted": "Posted 2 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ],
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "last_observed_at": "2026-12-04T23:59:47.545160+00:00"
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,

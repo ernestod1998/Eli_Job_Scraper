@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05 00:01 UTC",
+  "scraped_at": "2026-12-05 23:20 UTC",
   "total": 2,
   "new_count": 0,
   "jobs": [
@@ -16,7 +16,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T00:01:55.351941+00:00"
+      "last_observed_at": "2026-12-05T23:20:48.241946+00:00"
     },
     {
       "company": "Department of Industrial Relations",
@@ -31,7 +31,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T00:01:55.351953+00:00"
+      "last_observed_at": "2026-12-05T23:20:48.241957+00:00"
     }
   ],
   "new_jobs": [],
@@ -39,7 +39,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 22,
+    "location": 18,
     "stale": 0
   }
 }
