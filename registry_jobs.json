@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05 23:19 UTC",
+  "scraped_at": "2026-12-06 23:26 UTC",
   "total": 4,
   "new_count": 0,
   "jobs": [
@@ -36,6 +36,20 @@
       "title": "Compliance Analyst II - Enterprise Accounts",
       "location": "SAN RAMON",
       "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Compliance-Analyst-II---Enterprise-Accounts_JR-262333",
+      "date_posted": "Posted 6 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ],
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "last_observed_at": "2026-12-06T23:26:55.638302+00:00"
+    },
+    {
+      "company": "Robert Half",
+      "title": "Change Management Analyst IV",
+      "location": "SAN RAMON",
+      "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Change-Management-Analyst-IV_JR-262376",
       "date_posted": "Posted 4 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -43,21 +57,7 @@
       ],
       "california_eligibility": "local",
       "role_fit": "unverified",
-      "last_observed_at": "2026-12-04T23:59:47.545148+00:00"
-    },
-    {
-      "company": "Robert Half",
-      "title": "Change Management Analyst IV",
-      "location": "SAN RAMON",
-      "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Change-Management-Analyst-IV_JR-262376",
-      "date_posted": "Posted 2 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ],
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "last_observed_at": "2026-12-04T23:59:47.545160+00:00"
+      "last_observed_at": "2026-12-06T23:26:55.638310+00:00"
     }
   ],
   "new_jobs": [],
