@@ -1,8 +1,23 @@
 {
-  "scraped_at": "2026-12-06 23:30 UTC",
-  "total": 2,
+  "scraped_at": "2026-12-08 05:47 UTC",
+  "total": 3,
   "new_count": 0,
   "jobs": [
+    {
+      "company": "Judicial Council of California",
+      "title": "Associate Fiscal Analyst JO#6813",
+      "location": "San Francisco County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541985",
+      "date_posted": "2026-12-07",
+      "salary": "$6909.00 - $9673.00",
+      "ats": "CalCareers",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-08T05:47:43.564206+00:00"
+    },
     {
       "company": "Department of Transportation",
       "title": "Permits Program Administrative Analyst",
@@ -16,7 +31,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-06T23:30:17.598514+00:00"
+      "last_observed_at": "2026-12-08T05:47:43.564217+00:00"
     },
     {
       "company": "Department of Industrial Relations",
@@ -31,7 +46,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-06T23:30:17.598525+00:00"
+      "last_observed_at": "2026-12-08T05:47:43.564219+00:00"
     }
   ],
   "new_jobs": [],
@@ -39,7 +54,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 17,
+    "location": 19,
     "stale": 0
   }
 }

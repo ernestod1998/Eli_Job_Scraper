@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-06 23:27 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-08 05:44 UTC",
+  "total": 2,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Customs and Border Protection",
@@ -16,15 +16,46 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-06T23:27:00.749875+00:00"
+      "last_observed_at": "2026-12-08T05:44:39.455620+00:00"
+    },
+    {
+      "company": "Citizenship and Immigration Services",
+      "title": "Management and Program Analyst",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov/job/895580200",
+      "date_posted": "2026-12-07",
+      "salary": "Starting at $47,490 Per year (GS 5-9)",
+      "ats": "USAJOBS",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-08T05:44:39.455632+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Citizenship and Immigration Services",
+      "title": "Management and Program Analyst",
+      "location": "Los Angeles, California",
+      "url": "https://www.usajobs.gov/job/895580200",
+      "date_posted": "2026-12-07",
+      "salary": "Starting at $47,490 Per year (GS 5-9)",
+      "ats": "USAJOBS",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-08T05:44:39.455632+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 57,
+    "location": 58,
     "stale": 0
   }
 }
