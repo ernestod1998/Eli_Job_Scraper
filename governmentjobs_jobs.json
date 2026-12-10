@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05 23:20 UTC",
+  "scraped_at": "2026-12-10 06:57 UTC",
   "total": 23,
   "new_count": 0,
   "jobs": [
@@ -46,7 +46,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510345+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926632+00:00"
     },
     {
       "company": "Superior Court of California, County of San Francisco",
@@ -61,7 +61,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510349+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926636+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -91,7 +91,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510353+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926637+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -226,7 +226,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510365+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926643+00:00"
     },
     {
       "company": "Marin Transit",
@@ -241,7 +241,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510359+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926642+00:00"
     },
     {
       "company": "City of Sacramento",
@@ -256,7 +256,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510342+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926625+00:00"
     },
     {
       "company": "City of Carson",
@@ -271,7 +271,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510352+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926639+00:00"
     },
     {
       "company": "City of Milpitas",
@@ -286,7 +286,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510355+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926641+00:00"
     },
     {
       "company": "LACERA",
@@ -316,7 +316,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510331+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926613+00:00"
     },
     {
       "company": "City of Burbank",
@@ -331,7 +331,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510347+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926634+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -346,7 +346,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-05T23:20:06.510350+00:00"
+      "last_observed_at": "2026-12-10T06:57:05.926638+00:00"
     }
   ],
   "new_jobs": [],

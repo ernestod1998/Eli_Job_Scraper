@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-09 02:39 UTC",
-  "total": 2945,
-  "new_count": 35,
+  "scraped_at": "2026-12-10 06:54 UTC",
+  "total": 2966,
+  "new_count": 21,
   "jobs": [
     {
       "company": "Kratos Defense and Security Solutions",
@@ -2158,7 +2158,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068537+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015317+00:00"
     },
     {
       "company": "ServiceTitan",
@@ -2186,7 +2186,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068543+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015323+00:00"
     },
     {
       "company": "Cedars-Sinai",
@@ -2195,13 +2195,12 @@
       "url": "https://www.linkedin.com/jobs/view/4406792135/",
       "date_posted": "2026-12-08",
       "ats": "LinkedIn",
-      "salary": "$95,451.20/hr - $152,713.60/hr",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068552+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015324+00:00"
     },
     {
       "company": "ABM Industries",
@@ -2537,7 +2536,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068589+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015342+00:00"
     },
     {
       "company": "Applied Materials",
@@ -2976,16 +2975,16 @@
     {
       "company": "Hadrian",
       "title": "Buyer",
-      "location": "Los Angeles, CA",
+      "location": "Los Angeles Metropolitan Area",
       "url": "https://www.linkedin.com/jobs/view/4473694218/",
-      "date_posted": "2026-11-18",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-19T23:38:25.686972+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015304+00:00"
     },
     {
       "company": "Ross Stores, Inc.",
@@ -3513,14 +3512,14 @@
       "title": "Senior Analyst, FP&A",
       "location": "Los Angeles, CA",
       "url": "https://www.linkedin.com/jobs/view/4474677280/",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-18T23:28:10.945347+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015282+00:00"
     },
     {
       "company": "Marvell Technology",
@@ -4054,7 +4053,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068567+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015334+00:00"
     },
     {
       "company": "Google",
@@ -11218,14 +11217,14 @@
       "title": "Junior Buyer",
       "location": "Whittier, CA",
       "url": "https://www.linkedin.com/jobs/view/4479563611/",
-      "date_posted": "2026-11-10",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-11T23:33:10.279606+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015273+00:00"
     },
     {
       "company": "Blue Origin",
@@ -13253,14 +13252,14 @@
       "title": "Sr. Financial Analyst, Creator Services, Amazon Music Finance",
       "location": "Culver City, CA",
       "url": "https://www.linkedin.com/jobs/view/4462805953/",
-      "date_posted": "2026-11-29",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-01T07:45:03.746607+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015286+00:00"
     },
     {
       "company": "SchoolsFirst Federal Credit Union",
@@ -17792,14 +17791,14 @@
       "title": "Senior Financial Analyst, Fire TV",
       "location": "Sunnyvale, CA",
       "url": "https://www.linkedin.com/jobs/view/4473555991/",
-      "date_posted": "2026-12-03",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-04T23:58:01.042769+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015311+00:00"
     },
     {
       "company": "Logitech",
@@ -20295,14 +20294,14 @@
       "title": "Procurement Buyer I",
       "location": "San Jose, CA",
       "url": "https://www.linkedin.com/jobs/view/4482739312/",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-18T23:28:10.945405+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015313+00:00"
     },
     {
       "company": "CommonSpirit Health",
@@ -20435,14 +20434,14 @@
       "title": "Buyer - Quantum Hardware, Center for Quantum Computing",
       "location": "Pasadena, CA",
       "url": "https://www.linkedin.com/jobs/view/4483186004/",
-      "date_posted": "2026-12-06",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-08T05:43:00.281907+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015305+00:00"
     },
     {
       "company": "Trader Joe's",
@@ -25522,14 +25521,14 @@
       "title": "Senior Financial Analyst, Prime Video Subscriptions",
       "location": "Culver City, CA",
       "url": "https://www.linkedin.com/jobs/view/4487520814/",
-      "date_posted": "2026-11-26",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-28T00:34:43.682895+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015281+00:00"
     },
     {
       "company": "LERETA, LLC",
@@ -25960,14 +25959,14 @@
       "title": "Sr. Accounting Transformation Program Analyst, Financial Business & Integration (FBI), Devices & Services",
       "location": "Culver City, CA",
       "url": "https://www.linkedin.com/jobs/view/4487270188/",
-      "date_posted": "2026-11-25",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-27T01:03:26.695329+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015296+00:00"
     },
     {
       "company": "SAIC",
@@ -30664,14 +30663,14 @@
       "title": "Senior Financial Analyst, Amazon Music FP&A",
       "location": "Culver City, CA",
       "url": "https://www.linkedin.com/jobs/view/4490337418/",
-      "date_posted": "2026-12-03",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-04T23:58:01.042729+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015283+00:00"
     },
     {
       "company": "Vaco by Highspring",
@@ -32694,7 +32693,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068572+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015335+00:00"
     },
     {
       "company": "Arup",
@@ -32708,7 +32707,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068584+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015341+00:00"
     },
     {
       "company": "AMISEQ",
@@ -32771,14 +32770,14 @@
       "title": "Project Finance Analyst III",
       "location": "Sacramento, CA",
       "url": "https://www.linkedin.com/jobs/view/4491726301/",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-18T23:28:10.945342+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015278+00:00"
     },
     {
       "company": "Formation Environmental, LLC",
@@ -32801,13 +32800,12 @@
       "url": "https://www.linkedin.com/jobs/view/4490186259/",
       "date_posted": "2026-12-08",
       "ats": "LinkedIn",
-      "salary": "$8,766.00/mo - $10,973.00/mo",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068538+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015319+00:00"
     },
     {
       "company": "Adventist Health",
@@ -32870,14 +32868,14 @@
       "title": "Financial Analyst - Construction",
       "location": "Newport Beach, CA",
       "url": "https://www.linkedin.com/jobs/view/4490447118/",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-18T23:28:10.945351+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015294+00:00"
     },
     {
       "company": "Hays",
@@ -32989,7 +32987,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068549+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015330+00:00"
     },
     {
       "company": "SGS Consulting",
@@ -33053,42 +33051,42 @@
       "title": "Buyer 2",
       "location": "Carson, CA",
       "url": "https://www.linkedin.com/jobs/view/4490451201/",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-18T23:28:10.945367+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015301+00:00"
     },
     {
       "company": "Nikkiso Clean Energy & Industrial Gases",
-      "title": "Senior Buyer",
+      "title": "Buyer III",
       "location": "Huntington Beach, CA",
       "url": "https://www.linkedin.com/jobs/view/4491582832/",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-18T23:28:10.945368+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015298+00:00"
     },
     {
       "company": "Honeywell Aerospace",
       "title": "Sr Procurement Buyer",
       "location": "Torrance, CA",
       "url": "https://www.linkedin.com/jobs/view/4491739786/",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-18T23:28:10.945369+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015299+00:00"
     },
     {
       "company": "MAAS Companies, Inc.",
@@ -33293,14 +33291,14 @@
       "title": "Financial Analyst, Technical Infrastructure",
       "location": "Sunnyvale, CA",
       "url": "https://www.linkedin.com/jobs/view/4491159834/",
-      "date_posted": "2026-11-17",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-11-18T23:28:10.945388+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015308+00:00"
     },
     {
       "company": "Cisco",
@@ -33478,12 +33476,13 @@
       "url": "https://www.linkedin.com/jobs/view/4490171739/",
       "date_posted": "2026-12-08",
       "ats": "LinkedIn",
+      "salary": "$8,766.00/mo - $10,973.00/mo",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068578+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015340+00:00"
     },
     {
       "company": "Marvell Technology",
@@ -33707,7 +33706,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068581+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015347+00:00"
     },
     {
       "company": "Arup",
@@ -39707,7 +39706,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068562+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015327+00:00"
     },
     {
       "company": "CesiumAstro",
@@ -40909,43 +40908,42 @@
       "title": "HEALTH PROGRAM ANALYST III",
       "location": "Los Angeles County, CA",
       "url": "https://www.linkedin.com/jobs/view/4500092899/",
-      "date_posted": "2026-12-08",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068531+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015295+00:00"
     },
     {
       "company": "iHerb",
       "title": "Senior Buyer",
       "location": "Irvine, CA",
       "url": "https://www.linkedin.com/jobs/view/4499079463/",
-      "date_posted": "2026-12-08",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068533+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015306+00:00"
     },
     {
       "company": "Socure",
       "title": "Senior Financial Analyst",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4500081889/",
-      "date_posted": "2026-12-08",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
-      "salary": "$102,900.00/yr - $128,600.00/yr",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068534+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015312+00:00"
     },
     {
       "company": "California Governor's Office of Emergency Services",
@@ -40959,7 +40957,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068536+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015315+00:00"
     },
     {
       "company": "Ryder System, Inc.",
@@ -40973,7 +40971,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068539+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015316+00:00"
     },
     {
       "company": "HARMAN International",
@@ -40987,7 +40985,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068541+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015328+00:00"
     },
     {
       "company": "Northrop Grumman",
@@ -41015,7 +41013,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068545+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015322+00:00"
     },
     {
       "company": "PACSUN",
@@ -41043,7 +41041,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068550+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015325+00:00"
     },
     {
       "company": "Pacific World Corporation",
@@ -41057,7 +41055,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068550+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015326+00:00"
     },
     {
       "company": "Anduril Industries",
@@ -41071,7 +41069,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068554+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015320+00:00"
     },
     {
       "company": "ZIWI",
@@ -41099,7 +41097,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068559+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015331+00:00"
     },
     {
       "company": "GRAMMY Museum",
@@ -41142,7 +41140,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068563+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015332+00:00"
     },
     {
       "company": "NovAtel",
@@ -41156,7 +41154,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068565+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015333+00:00"
     },
     {
       "company": "MongoDB",
@@ -41170,7 +41168,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068566+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015336+00:00"
     },
     {
       "company": "MongoDB",
@@ -41184,7 +41182,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068567+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015337+00:00"
     },
     {
       "company": "Midi Health",
@@ -41269,7 +41267,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068582+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015343+00:00"
     },
     {
       "company": "Intrinsic",
@@ -41283,7 +41281,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068583+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015339+00:00"
     },
     {
       "company": "Lambda",
@@ -41311,7 +41309,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068589+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015344+00:00"
     },
     {
       "company": "Pottery Barn",
@@ -41325,7 +41323,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068590+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015345+00:00"
     },
     {
       "company": "Geneva Search Partners LLC",
@@ -41382,352 +41380,588 @@
         "general"
       ],
       "last_observed_at": "2026-12-09T02:39:54.068607+00:00"
+    },
+    {
+      "company": "Adventist Health",
+      "title": "Sr. Financial Analyst",
+      "location": "Roseville, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498366605/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015261+00:00"
+    },
+    {
+      "company": "California Lottery",
+      "title": "Compliance Analyst II",
+      "location": "Sacramento, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500653096/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015269+00:00"
+    },
+    {
+      "company": "Yami",
+      "title": "Buyer \u2013 Korean Food & Snacks (Bilingual Korean)",
+      "location": "Brea, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489550409/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015271+00:00"
+    },
+    {
+      "company": "VetJobs",
+      "title": "Strategic Buyer - Manufacturing Network - Irvine, CA",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498353318/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015274+00:00"
+    },
+    {
+      "company": "Balanced Body",
+      "title": "Buyer",
+      "location": "Sacramento, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500226097/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015275+00:00"
+    },
+    {
+      "company": "Strive Solutions",
+      "title": "Senior Strategic Buyer",
+      "location": "Vacaville, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497919205/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015277+00:00"
+    },
+    {
+      "company": "Kimley-Horn",
+      "title": "Project Accountant",
+      "location": "Sacramento, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499381201/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015279+00:00"
+    },
+    {
+      "company": "AXS",
+      "title": "Global Sr. FP&A Analyst",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500222646/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015285+00:00"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Sr. Financial Analyst",
+      "location": "Hawthorne, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500481333/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015287+00:00"
+    },
+    {
+      "company": "Metasys Technologies",
+      "title": "Procurement Analyst",
+      "location": "Orange, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499368812/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015289+00:00"
+    },
+    {
+      "company": "Children's Hospital Los Angeles (CHLA)",
+      "title": "Managed Care Contracts Administrator",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500257695/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015290+00:00"
+    },
+    {
+      "company": "UC Irvine",
+      "title": "Senior Post Award Contracts and Grants Analyst",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500244168/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015291+00:00"
+    },
+    {
+      "company": "Caltech",
+      "title": "Grants Analyst",
+      "location": "Pasadena, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498320740/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015292+00:00"
+    },
+    {
+      "company": "Bright Event Rentals",
+      "title": "Senior Financial Analyst",
+      "location": "Torrance, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500481309/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015293+00:00"
+    },
+    {
+      "company": "Bureau of Prisons/Federal Prison System",
+      "title": "Management Analyst",
+      "location": "Long Beach, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499389383/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015297+00:00"
+    },
+    {
+      "company": "Volex",
+      "title": "Buyer",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500427709/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015300+00:00"
+    },
+    {
+      "company": "Amca",
+      "title": "Supply Chain Buyer I",
+      "location": "El Segundo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497927277/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015303+00:00"
+    },
+    {
+      "company": "24 Seven Talent",
+      "title": "Associate Buyer",
+      "location": "Anaheim, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500217389/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015307+00:00"
+    },
+    {
+      "company": "Amazon",
+      "title": "Senior Financial Analyst - FP&A, Amazon One Medical - Finance",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500447280/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015309+00:00"
+    },
+    {
+      "company": "Mainspring Energy",
+      "title": "NPI/R&D Electrical Buyer",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499604172/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015314+00:00"
+    },
+    {
+      "company": "Aditi Consulting",
+      "title": "Financial Analyst",
+      "location": "Rancho Cordova, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500035514/",
+      "date_posted": "2026-12-08",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015318+00:00"
     }
   ],
   "new_jobs": [
     {
-      "company": "Envista Holdings Corporation",
+      "company": "Adventist Health",
       "title": "Sr. Financial Analyst",
+      "location": "Roseville, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498366605/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015261+00:00"
+    },
+    {
+      "company": "California Lottery",
+      "title": "Compliance Analyst II",
+      "location": "Sacramento, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500653096/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015269+00:00"
+    },
+    {
+      "company": "Yami",
+      "title": "Buyer \u2013 Korean Food & Snacks (Bilingual Korean)",
       "location": "Brea, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500095422/",
-      "date_posted": "2026-12-08",
+      "url": "https://www.linkedin.com/jobs/view/4489550409/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068521+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015271+00:00"
     },
     {
-      "company": "County of Los Angeles",
-      "title": "HEALTH PROGRAM ANALYST III",
-      "location": "Los Angeles County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500092899/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068531+00:00"
-    },
-    {
-      "company": "iHerb",
-      "title": "Senior Buyer",
+      "company": "VetJobs",
+      "title": "Strategic Buyer - Manufacturing Network - Irvine, CA",
       "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499079463/",
-      "date_posted": "2026-12-08",
+      "url": "https://www.linkedin.com/jobs/view/4498353318/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068533+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015274+00:00"
     },
     {
-      "company": "Socure",
-      "title": "Senior Financial Analyst",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500081889/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "salary": "$102,900.00/yr - $128,600.00/yr",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068534+00:00"
-    },
-    {
-      "company": "California Governor's Office of Emergency Services",
-      "title": "Program Analyst",
+      "company": "Balanced Body",
+      "title": "Buyer",
       "location": "Sacramento, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497900293/",
-      "date_posted": "2026-12-08",
+      "url": "https://www.linkedin.com/jobs/view/4500226097/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
-      "role_fit": "unverified",
+      "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068536+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015275+00:00"
     },
     {
-      "company": "Ryder System, Inc.",
-      "title": "Outside Services Vendor Management Analyst - REMOTE",
+      "company": "Strive Solutions",
+      "title": "Senior Strategic Buyer",
+      "location": "Vacaville, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497919205/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015277+00:00"
+    },
+    {
+      "company": "Kimley-Horn",
+      "title": "Project Accountant",
       "location": "Sacramento, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499066169/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068539+00:00"
-    },
-    {
-      "company": "HARMAN International",
-      "title": "Financial Analyst, Global",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497476175/",
-      "date_posted": "2026-12-08",
+      "url": "https://www.linkedin.com/jobs/view/4499381201/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068541+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015279+00:00"
     },
     {
-      "company": "Northrop Grumman",
-      "title": "Budget Analyst - Level 3 or 4",
-      "location": "Redondo Beach, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500094053/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068542+00:00"
-    },
-    {
-      "company": "AEG",
+      "company": "AXS",
       "title": "Global Sr. FP&A Analyst",
       "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499057712/",
-      "date_posted": "2026-12-08",
+      "url": "https://www.linkedin.com/jobs/view/4500222646/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068545+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015285+00:00"
     },
     {
-      "company": "PACSUN",
-      "title": "Trade Compliance Analyst",
-      "location": "Anaheim, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500053218/",
-      "date_posted": "2026-12-08",
+      "company": "SpaceX",
+      "title": "Sr. Financial Analyst",
+      "location": "Hawthorne, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500481333/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015287+00:00"
+    },
+    {
+      "company": "Metasys Technologies",
+      "title": "Procurement Analyst",
+      "location": "Orange, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499368812/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015289+00:00"
+    },
+    {
+      "company": "Children's Hospital Los Angeles (CHLA)",
+      "title": "Managed Care Contracts Administrator",
+      "location": "Los Angeles, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500257695/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015290+00:00"
+    },
+    {
+      "company": "UC Irvine",
+      "title": "Senior Post Award Contracts and Grants Analyst",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500244168/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015291+00:00"
+    },
+    {
+      "company": "Caltech",
+      "title": "Grants Analyst",
+      "location": "Pasadena, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498320740/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015292+00:00"
+    },
+    {
+      "company": "Bright Event Rentals",
+      "title": "Senior Financial Analyst",
+      "location": "Torrance, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500481309/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015293+00:00"
+    },
+    {
+      "company": "Bureau of Prisons/Federal Prison System",
+      "title": "Management Analyst",
+      "location": "Long Beach, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499389383/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068547+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015297+00:00"
     },
     {
-      "company": "Boeing",
-      "title": "Experienced or Senior Procurement Analyst",
+      "company": "Volex",
+      "title": "Buyer",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500427709/",
+      "date_posted": "2026-12-09",
+      "ats": "LinkedIn",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-10T06:54:03.015300+00:00"
+    },
+    {
+      "company": "Amca",
+      "title": "Supply Chain Buyer I",
       "location": "El Segundo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497473068/",
-      "date_posted": "2026-12-08",
+      "url": "https://www.linkedin.com/jobs/view/4497927277/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068550+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015303+00:00"
     },
     {
-      "company": "Pacific World Corporation",
-      "title": "Demand Planner and Buyer",
-      "location": "Los Angeles County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497467461/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068550+00:00"
-    },
-    {
-      "company": "Anduril Industries",
-      "title": "Senior Financial Analyst, Connected Warfare",
-      "location": "Costa Mesa, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500015529/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068554+00:00"
-    },
-    {
-      "company": "ZIWI",
-      "title": "Senior Financial Analyst, Sales & Marketing Finance",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497464136/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068557+00:00"
-    },
-    {
-      "company": "L3Harris Technologies",
-      "title": "Specialist, Program Finance Analyst",
+      "company": "24 Seven Talent",
+      "title": "Associate Buyer",
       "location": "Anaheim, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499878050/",
-      "date_posted": "2026-12-08",
+      "url": "https://www.linkedin.com/jobs/view/4500217389/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068559+00:00"
-    },
-    {
-      "company": "GRAMMY Museum",
-      "title": "Financial Analyst",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500048052/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "salary": "$73,400.00/yr - $81,100.00/yr",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068560+00:00"
-    },
-    {
-      "company": "Matura Farrington",
-      "title": "Sr Client Accounting Analyst",
-      "location": "Los Angeles, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499041791/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068561+00:00"
-    },
-    {
-      "company": "The Marvin Group",
-      "title": "SOURCING BUYER IV",
-      "location": "Inglewood, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497465272/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068563+00:00"
-    },
-    {
-      "company": "NovAtel",
-      "title": "Senior Buyer",
-      "location": "Torrance, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500069311/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068565+00:00"
-    },
-    {
-      "company": "MongoDB",
-      "title": "Senior Financial Analyst",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500045355/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068566+00:00"
-    },
-    {
-      "company": "MongoDB",
-      "title": "Senior Financial Analyst",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500040444/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068567+00:00"
-    },
-    {
-      "company": "Midi Health",
-      "title": "Senior Financial Analyst",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500038605/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068571+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015307+00:00"
     },
     {
       "company": "Amazon",
-      "title": "Senior Finance Analyst, Devices & Services, OPD finance headcount",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499870228/",
-      "date_posted": "2026-12-08",
+      "title": "Senior Financial Analyst - FP&A, Amazon One Medical - Finance",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500447280/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068573+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015309+00:00"
     },
     {
-      "company": "Everpure",
-      "title": "Senior Financial Analyst",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499043671/",
-      "date_posted": "2026-12-08",
+      "company": "Mainspring Energy",
+      "title": "NPI/R&D Electrical Buyer",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499604172/",
+      "date_posted": "2026-12-09",
       "ats": "LinkedIn",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068576+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015314+00:00"
     },
     {
-      "company": "KLA",
+      "company": "Aditi Consulting",
       "title": "Financial Analyst",
-      "location": "Milpitas, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497495363/",
+      "location": "Rancho Cordova, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500035514/",
       "date_posted": "2026-12-08",
       "ats": "LinkedIn",
       "california_eligibility": "local",
@@ -41735,155 +41969,14 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-09T02:39:54.068576+00:00"
-    },
-    {
-      "company": "Restaurant365",
-      "title": "Lead Payroll Tax and Compliance Analyst",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4499466728/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "salary": "$96,400.00/yr - $120,500.00/yr",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068579+00:00"
-    },
-    {
-      "company": "Hyve Solutions",
-      "title": "Supply Chain Buyer",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500040730/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068582+00:00"
-    },
-    {
-      "company": "Intrinsic",
-      "title": "Senior Financial Analyst",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497486316/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068583+00:00"
-    },
-    {
-      "company": "Lambda",
-      "title": "Senior Financial Reporting Analyst",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497475055/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068586+00:00"
-    },
-    {
-      "company": "Pottery Barn Kids",
-      "title": "Associate Buyer, Playroom and Occasion - Pottery Barn Kids",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500064880/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068589+00:00"
-    },
-    {
-      "company": "Pottery Barn",
-      "title": "Associate Buyer, Bedding - Pottery Barn",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500071741/",
-      "date_posted": "2026-12-08",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068590+00:00"
-    },
-    {
-      "company": "Geneva Search Partners LLC",
-      "title": "Senior Financial Analyst",
-      "location": "Costa Mesa, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499407289/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068595+00:00"
-    },
-    {
-      "company": "PACSUN",
-      "title": "Buyer, Men's Denim",
-      "location": "Anaheim, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498629917/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068604+00:00"
-    },
-    {
-      "company": "DSJ Global",
-      "title": "Senior Strategic Buyer",
-      "location": "Los Angeles Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4499276178/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068605+00:00"
-    },
-    {
-      "company": "ACCA Careers",
-      "title": "Senior Financial Analyst",
-      "location": "Alameda, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499867097/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-09T02:39:54.068607+00:00"
+      "last_observed_at": "2026-12-10T06:54:03.015318+00:00"
     }
   ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 145,
+    "location": 37,
     "stale": 0
   }
 }
