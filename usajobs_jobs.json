@@ -1,30 +1,14 @@
 {
-  "scraped_at": "2026-12-11 08:36 UTC",
-  "total": 1,
+  "scraped_at": "2026-12-12 08:49 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "Citizenship and Immigration Services",
-      "title": "Management and Program Analyst",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov/job/895580200",
-      "date_posted": "2026-12-07",
-      "salary": "Starting at $47,490 Per year (GS 5-9)",
-      "ats": "USAJOBS",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-11T08:36:20.426260+00:00"
-    }
-  ],
+  "jobs": [],
   "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 63,
+    "location": 54,
     "stale": 0
   }
 }
