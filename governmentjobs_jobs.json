@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-14 07:07 UTC",
-  "total": 28,
-  "new_count": 0,
+  "scraped_at": "2026-12-15 13:22 UTC",
+  "total": 30,
+  "new_count": 2,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -91,7 +91,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789151+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674160+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -256,7 +256,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789143+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674155+00:00"
     },
     {
       "company": "City of Carson",
@@ -271,7 +271,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789152+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674163+00:00"
     },
     {
       "company": "City of Milpitas",
@@ -286,7 +286,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789154+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674164+00:00"
     },
     {
       "company": "LACERA",
@@ -301,7 +301,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789157+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674167+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -316,7 +316,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789140+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674153+00:00"
     },
     {
       "company": "City of Burbank",
@@ -331,7 +331,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789147+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674158+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -346,7 +346,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789150+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674161+00:00"
     },
     {
       "company": "Metropolitan Transportation Commission",
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789125+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674138+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -376,7 +376,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789155+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674166+00:00"
     },
     {
       "company": "City of Hermosa Beach",
@@ -391,7 +391,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789163+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674172+00:00"
     },
     {
       "company": "Santa Clara Valley Water District (CA)",
@@ -406,7 +406,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-14T07:07:41.789165+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674174+00:00"
     },
     {
       "company": "Santa Clara Valley Water District (CA)",
@@ -421,10 +421,71 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-11T08:37:23.045261+00:00"
+      "last_observed_at": "2026-12-15T13:22:52.674175+00:00"
+    },
+    {
+      "company": "Judicial Council of California",
+      "title": "Budget Analyst (Fiscal Analyst) (JO# 6832)",
+      "location": "Sacramento, CA",
+      "url": "https://www.governmentjobs.com/jobs/154780-1/budget-analyst-fiscal-analyst-jo-6832",
+      "date_posted": "",
+      "salary": "$7,513.00 - $11,270.00 Monthly",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-15T13:22:52.674150+00:00"
+    },
+    {
+      "company": "City of Sunnyvale",
+      "title": "Administrative Analyst",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.governmentjobs.com/jobs/5576293-0/administrative-analyst",
+      "date_posted": "",
+      "salary": "$49.80 - $63.55 Hourly",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-15T13:22:52.674157+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Judicial Council of California",
+      "title": "Budget Analyst (Fiscal Analyst) (JO# 6832)",
+      "location": "Sacramento, CA",
+      "url": "https://www.governmentjobs.com/jobs/154780-1/budget-analyst-fiscal-analyst-jo-6832",
+      "date_posted": "",
+      "salary": "$7,513.00 - $11,270.00 Monthly",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-15T13:22:52.674150+00:00"
+    },
+    {
+      "company": "City of Sunnyvale",
+      "title": "Administrative Analyst",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.governmentjobs.com/jobs/5576293-0/administrative-analyst",
+      "date_posted": "",
+      "salary": "$49.80 - $63.55 Hourly",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-15T13:22:52.674157+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,

@@ -1,14 +1,46 @@
 {
-  "scraped_at": "2026-12-14 07:07 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": [],
+  "scraped_at": "2026-12-15 13:23 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "San Mateo County Transit District Samtrans",
+      "title": "Principal Billing Analyst",
+      "location": "San Francisco/Peninsula",
+      "url": "https://www.calopps.org/san-mateo-county-transit-district-samtrans/job-20798486",
+      "date_posted": "",
+      "salary": "$129,834.00-$181,767.00",
+      "ats": "CalOpps",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-15T13:23:11.710709+00:00"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "San Mateo County Transit District Samtrans",
+      "title": "Principal Billing Analyst",
+      "location": "San Francisco/Peninsula",
+      "url": "https://www.calopps.org/san-mateo-county-transit-district-samtrans/job-20798486",
+      "date_posted": "",
+      "salary": "$129,834.00-$181,767.00",
+      "ats": "CalOpps",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-15T13:23:11.710709+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 5,
+    "location": 6,
     "stale": 0
   }
 }
