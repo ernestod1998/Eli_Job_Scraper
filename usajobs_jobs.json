@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-16 23:30 UTC",
+  "scraped_at": "2026-12-17 21:18 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Office of Chief of Space Operations",
@@ -16,31 +16,15 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-16T23:30:40.931118+00:00"
+      "last_observed_at": "2026-12-17T21:18:37.051442+00:00"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Office of Chief of Space Operations",
-      "title": "Management Analyst, 61 FSS",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov/job/896970100",
-      "date_posted": "2026-12-16",
-      "salary": "Starting at $104,349 Per year (NH 3)",
-      "ats": "USAJOBS",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-16T23:30:40.931118+00:00"
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 67,
+    "location": 68,
     "stale": 0
   }
 }

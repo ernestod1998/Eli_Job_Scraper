@@ -1,23 +1,8 @@
 {
-  "scraped_at": "2026-12-16 23:33 UTC",
+  "scraped_at": "2026-12-17 21:20 UTC",
   "total": 2,
   "new_count": 0,
   "jobs": [
-    {
-      "company": "Department of Industrial Relations",
-      "title": "Labor Compliance Analyst",
-      "location": "Los Angeles County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541662",
-      "date_posted": "2026-12-03",
-      "salary": "$3861.00 - $6276.00",
-      "ats": "CalCareers",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-16T23:33:52.218299+00:00"
-    },
     {
       "company": "Judicial Council of California",
       "title": "Associate Fiscal Analyst JO#6813",
@@ -31,7 +16,22 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-16T23:33:52.218310+00:00"
+      "last_observed_at": "2026-12-17T21:20:16.270404+00:00"
+    },
+    {
+      "company": "Department of Industrial Relations",
+      "title": "Labor Compliance Analyst",
+      "location": "Los Angeles County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541662",
+      "date_posted": "2026-12-03",
+      "salary": "$3861.00 - $6276.00",
+      "ats": "CalCareers",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-17T21:20:16.270415+00:00"
     }
   ],
   "new_jobs": [],
@@ -39,7 +39,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 19,
+    "location": 18,
     "stale": 0
   }
 }
