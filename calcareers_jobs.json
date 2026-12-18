@@ -1,23 +1,8 @@
 {
-  "scraped_at": "2026-12-17 21:20 UTC",
+  "scraped_at": "2026-12-18 21:15 UTC",
   "total": 2,
   "new_count": 0,
   "jobs": [
-    {
-      "company": "Judicial Council of California",
-      "title": "Associate Fiscal Analyst JO#6813",
-      "location": "San Francisco County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541985",
-      "date_posted": "2026-12-07",
-      "salary": "$6909.00 - $9673.00",
-      "ats": "CalCareers",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-17T21:20:16.270404+00:00"
-    },
     {
       "company": "Department of Industrial Relations",
       "title": "Labor Compliance Analyst",
@@ -31,7 +16,22 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-17T21:20:16.270415+00:00"
+      "last_observed_at": "2026-12-18T21:15:54.537378+00:00"
+    },
+    {
+      "company": "Judicial Council of California",
+      "title": "Associate Fiscal Analyst JO#6813",
+      "location": "San Francisco County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541985",
+      "date_posted": "2026-12-07",
+      "salary": "$6909.00 - $9673.00",
+      "ats": "CalCareers",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-18T21:15:54.537390+00:00"
     }
   ],
   "new_jobs": [],
@@ -39,7 +39,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 18,
+    "location": 22,
     "stale": 0
   }
 }

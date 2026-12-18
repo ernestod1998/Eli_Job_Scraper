@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 21:19 UTC",
-  "total": 30,
-  "new_count": 0,
+  "scraped_at": "2026-12-18 21:15 UTC",
+  "total": 31,
+  "new_count": 1,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -256,7 +256,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-17T21:19:25.379787+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762367+00:00"
     },
     {
       "company": "City of Carson",
@@ -286,7 +286,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-17T21:19:25.379795+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762371+00:00"
     },
     {
       "company": "LACERA",
@@ -301,7 +301,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-15T13:22:52.674167+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762375+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -331,7 +331,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-17T21:19:25.379790+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762370+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-17T21:19:25.379768+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762349+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -376,7 +376,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-17T21:19:25.379797+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762373+00:00"
     },
     {
       "company": "City of Hermosa Beach",
@@ -391,7 +391,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-15T13:22:52.674172+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762376+00:00"
     },
     {
       "company": "Santa Clara Valley Water District (CA)",
@@ -406,7 +406,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-15T13:22:52.674174+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762378+00:00"
     },
     {
       "company": "Santa Clara Valley Water District (CA)",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-17T21:19:25.379782+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762362+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,10 +451,41 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-17T21:19:25.379789+00:00"
+      "last_observed_at": "2026-12-18T21:15:18.762369+00:00"
+    },
+    {
+      "company": "Judicial Council of California",
+      "title": "Senior Fiscal Analyst (JO#6838)",
+      "location": "Sacramento, CA",
+      "url": "https://www.governmentjobs.com/jobs/155006-1/senior-fiscal-analyst-jo6838",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-18T21:15:18.762374+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Judicial Council of California",
+      "title": "Senior Fiscal Analyst (JO#6838)",
+      "location": "Sacramento, CA",
+      "url": "https://www.governmentjobs.com/jobs/155006-1/senior-fiscal-analyst-jo6838",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-18T21:15:18.762374+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
