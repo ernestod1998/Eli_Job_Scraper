@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-20T20:42:00.432472+00:00",
+  "updated_at": "2026-12-21T23:41:46.483885+00:00",
   "sources": {
     "linkedin": {
       "status": "partial",
-      "last_attempt": "2026-12-20T20:34:47.359884+00:00",
+      "last_attempt": "2026-12-21T23:35:09.947238+00:00",
       "last_success": "2026-10-03T19:56:54.709135+00:00",
-      "observations": 69,
+      "observations": 41,
       "error": "Source reported incomplete collection; see workflow logs."
     },
     "indeed": {
       "status": "success",
-      "last_attempt": "2026-12-20T20:38:03.534833+00:00",
-      "last_success": "2026-12-20T20:38:48.753061+00:00",
-      "observations": 19,
+      "last_attempt": "2026-12-21T23:37:53.344778+00:00",
+      "last_success": "2026-12-21T23:38:38.152700+00:00",
+      "observations": 12,
       "error": ""
     },
     "boards": {
       "status": "failure",
-      "last_attempt": "2026-12-20T20:38:48.753597+00:00",
+      "last_attempt": "2026-12-21T23:38:38.153215+00:00",
       "last_success": null,
       "observations": 0,
       "error": "Source reported incomplete collection; see workflow logs."
     },
     "registry": {
       "status": "partial",
-      "last_attempt": "2026-12-20T20:39:24.601884+00:00",
+      "last_attempt": "2026-12-21T23:39:14.619180+00:00",
       "last_success": "2026-12-01T07:47:08.523875+00:00",
-      "observations": 3,
+      "observations": 2,
       "error": "Source reported incomplete collection; see workflow logs."
     },
     "usajobs": {
       "status": "success",
-      "last_attempt": "2026-12-20T20:39:55.747857+00:00",
-      "last_success": "2026-12-20T20:40:01.689463+00:00",
-      "observations": 1,
+      "last_attempt": "2026-12-21T23:39:38.471125+00:00",
+      "last_success": "2026-12-21T23:39:44.372109+00:00",
+      "observations": 0,
       "error": ""
     },
     "governmentjobs": {
       "status": "partial",
-      "last_attempt": "2026-12-20T20:40:01.690026+00:00",
+      "last_attempt": "2026-12-21T23:39:44.372622+00:00",
       "last_success": "2026-11-26T01:05:37.434767+00:00",
-      "observations": 7,
+      "observations": 6,
       "error": "Source reported incomplete collection; see workflow logs."
     },
     "calopps": {
       "status": "success",
-      "last_attempt": "2026-12-20T20:41:16.477963+00:00",
-      "last_success": "2026-12-20T20:41:35.349589+00:00",
+      "last_attempt": "2026-12-21T23:40:59.031122+00:00",
+      "last_success": "2026-12-21T23:41:18.769343+00:00",
       "observations": 1,
       "error": ""
     },
     "calcareers": {
       "status": "success",
-      "last_attempt": "2026-12-20T20:41:35.350090+00:00",
-      "last_success": "2026-12-20T20:42:00.432451+00:00",
+      "last_attempt": "2026-12-21T23:41:18.769833+00:00",
+      "last_success": "2026-12-21T23:41:46.483867+00:00",
       "observations": 2,
       "error": ""
     }
