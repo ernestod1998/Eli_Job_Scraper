@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21 23:40 UTC",
-  "total": 31,
-  "new_count": 0,
+  "scraped_at": "2026-12-22 22:04 UTC",
+  "total": 33,
+  "new_count": 2,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -286,7 +286,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-21T23:40:58.823655+00:00"
+      "last_observed_at": "2026-12-22T22:04:39.944090+00:00"
     },
     {
       "company": "LACERA",
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-21T23:40:58.823628+00:00"
+      "last_observed_at": "2026-12-22T22:04:39.944057+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -376,7 +376,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-21T23:40:58.823657+00:00"
+      "last_observed_at": "2026-12-22T22:04:39.944092+00:00"
     },
     {
       "company": "City of Hermosa Beach",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-21T23:40:58.823639+00:00"
+      "last_observed_at": "2026-12-22T22:04:39.944069+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,7 +451,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-21T23:40:58.823653+00:00"
+      "last_observed_at": "2026-12-22T22:04:39.944088+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -466,10 +466,71 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-21T23:40:58.823658+00:00"
+      "last_observed_at": "2026-12-22T22:04:39.944095+00:00"
+    },
+    {
+      "company": "California State University, Fullerton",
+      "title": "Administrative Analyst, Office of the Provost (Administrative Analyst/Specialist Non-Exempt)",
+      "location": "Fullerton, CA",
+      "url": "https://www.governmentjobs.com/jobs/155116-1/administrative-analyst-office-of-the-provost-administrative-analyst-specialist",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-22T22:04:39.944089+00:00"
+    },
+    {
+      "company": "County of Orange",
+      "title": "Procurement Contract Analyst",
+      "location": "Santa Ana, CA",
+      "url": "https://www.governmentjobs.com/jobs/5587294-0/procurement-contract-analyst",
+      "date_posted": "",
+      "salary": "$98,966.40 - $137,072.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-22T22:04:39.944093+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "California State University, Fullerton",
+      "title": "Administrative Analyst, Office of the Provost (Administrative Analyst/Specialist Non-Exempt)",
+      "location": "Fullerton, CA",
+      "url": "https://www.governmentjobs.com/jobs/155116-1/administrative-analyst-office-of-the-provost-administrative-analyst-specialist",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-22T22:04:39.944089+00:00"
+    },
+    {
+      "company": "County of Orange",
+      "title": "Procurement Contract Analyst",
+      "location": "Santa Ana, CA",
+      "url": "https://www.governmentjobs.com/jobs/5587294-0/procurement-contract-analyst",
+      "date_posted": "",
+      "salary": "$98,966.40 - $137,072.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-22T22:04:39.944093+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
