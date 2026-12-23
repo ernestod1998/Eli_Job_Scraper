@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22 22:05 UTC",
+  "scraped_at": "2026-12-23 22:05 UTC",
   "total": 2,
   "new_count": 0,
   "jobs": [
@@ -16,7 +16,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:05:26.630370+00:00"
+      "last_observed_at": "2026-12-23T22:05:17.738005+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -31,7 +31,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:05:26.630382+00:00"
+      "last_observed_at": "2026-12-23T22:05:17.738016+00:00"
     }
   ],
   "new_jobs": [],
@@ -39,7 +39,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 21,
+    "location": 22,
     "stale": 0
   }
 }
