@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-23 22:04 UTC",
+  "scraped_at": "2026-12-24 22:04 UTC",
   "total": 2,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "San Bruno",
@@ -16,7 +16,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-23T22:04:47.964414+00:00"
+      "last_observed_at": "2026-12-24T22:04:25.822743+00:00"
     },
     {
       "company": "San Mateo County Transit District Samtrans",
@@ -31,31 +31,15 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-23T22:04:47.964426+00:00"
+      "last_observed_at": "2026-12-24T22:04:25.822757+00:00"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "San Bruno",
-      "title": "Management Analyst II",
-      "location": "San Francisco/Peninsula",
-      "url": "https://www.calopps.org/san-bruno/job-20800275",
-      "date_posted": "",
-      "salary": "$108,465.00-$133,101.00 Annually",
-      "ats": "CalOpps",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-23T22:04:47.964414+00:00"
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 7,
+    "location": 6,
     "stale": 0
   }
 }

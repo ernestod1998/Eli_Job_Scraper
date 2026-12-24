@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-22 22:04 UTC",
-  "total": 33,
+  "scraped_at": "2026-12-24 22:04 UTC",
+  "total": 35,
   "new_count": 2,
   "jobs": [
     {
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944057+00:00"
+      "last_observed_at": "2026-12-24T22:04:11.369411+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -376,7 +376,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944092+00:00"
+      "last_observed_at": "2026-12-24T22:04:11.369436+00:00"
     },
     {
       "company": "City of Hermosa Beach",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944069+00:00"
+      "last_observed_at": "2026-12-24T22:04:11.369424+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,7 +451,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944088+00:00"
+      "last_observed_at": "2026-12-24T22:04:11.369432+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -481,7 +481,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944089+00:00"
+      "last_observed_at": "2026-12-24T22:04:11.369433+00:00"
     },
     {
       "company": "County of Orange",
@@ -497,14 +497,27 @@
         "general"
       ],
       "last_observed_at": "2026-12-22T22:04:39.944093+00:00"
-    }
-  ],
-  "new_jobs": [
+    },
     {
       "company": "California State University, Fullerton",
-      "title": "Administrative Analyst, Office of the Provost (Administrative Analyst/Specialist Non-Exempt)",
+      "title": "Senior Budget Analyst (Budget Analyst III)",
       "location": "Fullerton, CA",
-      "url": "https://www.governmentjobs.com/jobs/155116-1/administrative-analyst-office-of-the-provost-administrative-analyst-specialist",
+      "url": "https://www.governmentjobs.com/jobs/155240-1/senior-budget-analyst-budget-analyst-iii",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-24T22:04:11.369430+00:00"
+    },
+    {
+      "company": "California State University, Fullerton",
+      "title": "Student Accounts Analyst (Administrative Analyst/Specialist Non-Exempt)",
+      "location": "Fullerton, CA",
+      "url": "https://www.governmentjobs.com/jobs/155238-1/student-accounts-analyst-administrative-analyst-specialist-non-exempt",
       "date_posted": "",
       "salary": "",
       "ats": "NEOGOV",
@@ -513,22 +526,39 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944089+00:00"
-    },
+      "last_observed_at": "2026-12-24T22:04:11.369435+00:00"
+    }
+  ],
+  "new_jobs": [
     {
-      "company": "County of Orange",
-      "title": "Procurement Contract Analyst",
-      "location": "Santa Ana, CA",
-      "url": "https://www.governmentjobs.com/jobs/5587294-0/procurement-contract-analyst",
+      "company": "California State University, Fullerton",
+      "title": "Senior Budget Analyst (Budget Analyst III)",
+      "location": "Fullerton, CA",
+      "url": "https://www.governmentjobs.com/jobs/155240-1/senior-budget-analyst-budget-analyst-iii",
       "date_posted": "",
-      "salary": "$98,966.40 - $137,072.00 Annually",
+      "salary": "",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944093+00:00"
+      "last_observed_at": "2026-12-24T22:04:11.369430+00:00"
+    },
+    {
+      "company": "California State University, Fullerton",
+      "title": "Student Accounts Analyst (Administrative Analyst/Specialist Non-Exempt)",
+      "location": "Fullerton, CA",
+      "url": "https://www.governmentjobs.com/jobs/155238-1/student-accounts-analyst-administrative-analyst-specialist-non-exempt",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-24T22:04:11.369435+00:00"
     }
   ],
   "filter_stats": {
