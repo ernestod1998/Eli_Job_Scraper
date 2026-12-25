@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 22:04 UTC",
-  "total": 35,
-  "new_count": 2,
+  "scraped_at": "2026-12-25 22:01 UTC",
+  "total": 36,
+  "new_count": 1,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-24T22:04:11.369411+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667028+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -376,7 +376,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-24T22:04:11.369436+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667055+00:00"
     },
     {
       "company": "City of Hermosa Beach",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-24T22:04:11.369424+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667041+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,7 +451,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-24T22:04:11.369432+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667050+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -466,7 +466,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944095+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667058+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -481,7 +481,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-24T22:04:11.369433+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667051+00:00"
     },
     {
       "company": "County of Orange",
@@ -496,7 +496,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-22T22:04:39.944093+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667056+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -511,7 +511,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-24T22:04:11.369430+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667047+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -526,39 +526,39 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-24T22:04:11.369435+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667053+00:00"
+    },
+    {
+      "company": "City of Pasadena",
+      "title": "Management Analyst II (Development Services Concierge)",
+      "location": "City of Pasadena, CA",
+      "url": "https://www.governmentjobs.com/jobs/5590292-0/management-analyst-ii-development-services-concierge",
+      "date_posted": "",
+      "salary": "$84,580.00 - $105,725.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-25T22:01:58.667059+00:00"
     }
   ],
   "new_jobs": [
     {
-      "company": "California State University, Fullerton",
-      "title": "Senior Budget Analyst (Budget Analyst III)",
-      "location": "Fullerton, CA",
-      "url": "https://www.governmentjobs.com/jobs/155240-1/senior-budget-analyst-budget-analyst-iii",
+      "company": "City of Pasadena",
+      "title": "Management Analyst II (Development Services Concierge)",
+      "location": "City of Pasadena, CA",
+      "url": "https://www.governmentjobs.com/jobs/5590292-0/management-analyst-ii-development-services-concierge",
       "date_posted": "",
-      "salary": "",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-24T22:04:11.369430+00:00"
-    },
-    {
-      "company": "California State University, Fullerton",
-      "title": "Student Accounts Analyst (Administrative Analyst/Specialist Non-Exempt)",
-      "location": "Fullerton, CA",
-      "url": "https://www.governmentjobs.com/jobs/155238-1/student-accounts-analyst-administrative-analyst-specialist-non-exempt",
-      "date_posted": "",
-      "salary": "",
+      "salary": "$84,580.00 - $105,725.00 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "unverified",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-24T22:04:11.369435+00:00"
+      "last_observed_at": "2026-12-25T22:01:58.667059+00:00"
     }
   ],
   "filter_stats": {
