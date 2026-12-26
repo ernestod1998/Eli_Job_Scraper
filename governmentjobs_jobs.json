@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-25 22:01 UTC",
-  "total": 36,
+  "scraped_at": "2026-12-26 21:00 UTC",
+  "total": 37,
   "new_count": 1,
   "jobs": [
     {
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667028+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344545+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -376,7 +376,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667055+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344571+00:00"
     },
     {
       "company": "City of Hermosa Beach",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667041+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344562+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,7 +451,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667050+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344566+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -466,7 +466,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667058+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344574+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -481,7 +481,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667051+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344568+00:00"
     },
     {
       "company": "County of Orange",
@@ -496,7 +496,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667056+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344572+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -511,7 +511,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667047+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344564+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -526,7 +526,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667053+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344569+00:00"
     },
     {
       "company": "City of Pasadena",
@@ -541,24 +541,39 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667059+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344576+00:00"
+    },
+    {
+      "company": "County of Los Angeles",
+      "title": "HEALTH CARE FINANCIAL ANALYST/COMMUNITY PROGRAMS",
+      "location": "Los Angeles County, CA",
+      "url": "https://www.governmentjobs.com/jobs/4827547-0/health-care-financial-analyst-community-programs",
+      "date_posted": "",
+      "salary": "$78,136.32 - $105,295.68 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-26T21:00:26.344559+00:00"
     }
   ],
   "new_jobs": [
     {
-      "company": "City of Pasadena",
-      "title": "Management Analyst II (Development Services Concierge)",
-      "location": "City of Pasadena, CA",
-      "url": "https://www.governmentjobs.com/jobs/5590292-0/management-analyst-ii-development-services-concierge",
+      "company": "County of Los Angeles",
+      "title": "HEALTH CARE FINANCIAL ANALYST/COMMUNITY PROGRAMS",
+      "location": "Los Angeles County, CA",
+      "url": "https://www.governmentjobs.com/jobs/4827547-0/health-care-financial-analyst-community-programs",
       "date_posted": "",
-      "salary": "$84,580.00 - $105,725.00 Annually",
+      "salary": "$78,136.32 - $105,295.68 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
-      "role_fit": "unverified",
+      "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-25T22:01:58.667059+00:00"
+      "last_observed_at": "2026-12-26T21:00:26.344559+00:00"
     }
   ],
   "filter_stats": {
