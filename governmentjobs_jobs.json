@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-26 21:00 UTC",
+  "scraped_at": "2026-12-27 21:33 UTC",
   "total": 37,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344545+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011855+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -376,7 +376,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344571+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011880+00:00"
     },
     {
       "company": "City of Hermosa Beach",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344562+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011874+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,7 +451,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344566+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011877+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -466,7 +466,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344574+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011882+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -481,7 +481,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344568+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011878+00:00"
     },
     {
       "company": "County of Orange",
@@ -511,7 +511,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344564+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011876+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -526,7 +526,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344569+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011879+00:00"
     },
     {
       "company": "City of Pasadena",
@@ -556,26 +556,10 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344559+00:00"
+      "last_observed_at": "2026-12-27T21:33:44.011869+00:00"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "County of Los Angeles",
-      "title": "HEALTH CARE FINANCIAL ANALYST/COMMUNITY PROGRAMS",
-      "location": "Los Angeles County, CA",
-      "url": "https://www.governmentjobs.com/jobs/4827547-0/health-care-financial-analyst-community-programs",
-      "date_posted": "",
-      "salary": "$78,136.32 - $105,295.68 Annually",
-      "ats": "NEOGOV",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-26T21:00:26.344559+00:00"
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,

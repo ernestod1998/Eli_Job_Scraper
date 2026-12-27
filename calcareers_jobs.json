@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26 21:01 UTC",
+  "scraped_at": "2026-12-27 21:34 UTC",
   "total": 1,
   "new_count": 0,
   "jobs": [
@@ -16,7 +16,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:01:05.297052+00:00"
+      "last_observed_at": "2026-12-27T21:34:28.388768+00:00"
     }
   ],
   "new_jobs": [],
@@ -24,7 +24,7 @@
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 22,
+    "location": 23,
     "stale": 0
   }
 }
