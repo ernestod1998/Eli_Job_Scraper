@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-29 01:13 UTC",
+  "scraped_at": "2026-12-29 22:50 UTC",
   "total": 2,
   "new_count": 0,
   "jobs": [
@@ -16,7 +16,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-29T01:13:33.852839+00:00"
+      "last_observed_at": "2026-12-29T22:50:06.429625+00:00"
     },
     {
       "company": "San Mateo County Transit District Samtrans",
@@ -31,7 +31,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-29T01:13:33.852854+00:00"
+      "last_observed_at": "2026-12-29T22:50:06.429637+00:00"
     }
   ],
   "new_jobs": [],
