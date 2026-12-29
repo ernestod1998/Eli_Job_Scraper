@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-27 21:33 UTC",
-  "total": 37,
-  "new_count": 0,
+  "scraped_at": "2026-12-29 01:13 UTC",
+  "total": 38,
+  "new_count": 1,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-27T21:33:44.011855+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774816+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -376,7 +376,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-27T21:33:44.011880+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774847+00:00"
     },
     {
       "company": "City of Hermosa Beach",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-27T21:33:44.011874+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774838+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,7 +451,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-27T21:33:44.011877+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774842+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -481,7 +481,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-27T21:33:44.011878+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774844+00:00"
     },
     {
       "company": "County of Orange",
@@ -489,14 +489,14 @@
       "location": "Santa Ana, CA",
       "url": "https://www.governmentjobs.com/jobs/5587294-0/procurement-contract-analyst",
       "date_posted": "",
-      "salary": "$98,966.40 - $137,072.00 Annually",
+      "salary": "$99,964.80 - $138,444.80 Annually",
       "ats": "NEOGOV",
       "california_eligibility": "local",
       "role_fit": "matched",
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344572+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774848+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -511,7 +511,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-27T21:33:44.011876+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774840+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -526,7 +526,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-27T21:33:44.011879+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774845+00:00"
     },
     {
       "company": "City of Pasadena",
@@ -556,10 +556,41 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-27T21:33:44.011869+00:00"
+      "last_observed_at": "2026-12-29T01:13:18.774830+00:00"
+    },
+    {
+      "company": "County of Los Angeles",
+      "title": "HEALTH CARE FINANCIAL ANALYST - EMERGENCY APPOINTMENT (HOMELESSNESS)",
+      "location": "Los Angeles County, CA",
+      "url": "https://www.governmentjobs.com/jobs/5421564-0/health-care-financial-analyst-emergency-appointment-homelessness",
+      "date_posted": "",
+      "salary": "$78,136.32 - $105,295.68 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-29T01:13:18.774836+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "County of Los Angeles",
+      "title": "HEALTH CARE FINANCIAL ANALYST - EMERGENCY APPOINTMENT (HOMELESSNESS)",
+      "location": "Los Angeles County, CA",
+      "url": "https://www.governmentjobs.com/jobs/5421564-0/health-care-financial-analyst-emergency-appointment-homelessness",
+      "date_posted": "",
+      "salary": "$78,136.32 - $105,295.68 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "matched",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2026-12-29T01:13:18.774836+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
