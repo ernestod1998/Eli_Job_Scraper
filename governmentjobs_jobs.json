@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30 22:51 UTC",
+  "scraped_at": "2026-12-31 22:44 UTC",
   "total": 38,
   "new_count": 0,
   "jobs": [
@@ -361,7 +361,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-30T22:51:14.624769+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129040+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-30T22:51:14.624784+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129060+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,7 +451,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-30T22:51:14.624786+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129064+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -481,7 +481,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-30T22:51:14.624787+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129065+00:00"
     },
     {
       "company": "County of Orange",
@@ -496,7 +496,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-30T22:51:14.624790+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129068+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -511,7 +511,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-30T22:51:14.624786+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129062+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -526,7 +526,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-30T22:51:14.624788+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129067+00:00"
     },
     {
       "company": "City of Pasadena",
@@ -541,7 +541,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-26T21:00:26.344576+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129070+00:00"
     },
     {
       "company": "County of Los Angeles",
@@ -571,7 +571,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-30T22:51:14.624783+00:00"
+      "last_observed_at": "2026-12-31T22:44:10.129054+00:00"
     }
   ],
   "new_jobs": [],
