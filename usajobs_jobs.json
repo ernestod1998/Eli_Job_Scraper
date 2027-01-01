@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-31 22:43 UTC",
-  "total": 2,
-  "new_count": 1,
+  "scraped_at": "2027-01-01 22:48 UTC",
+  "total": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Space Systems Command",
@@ -16,46 +16,15 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:43:45.703586+00:00"
-    },
-    {
-      "company": "Veterans Health Administration",
-      "title": "Program Analyst",
-      "location": "San Francisco, California",
-      "url": "https://www.usajobs.gov/job/897793200",
-      "date_posted": "2026-12-23",
-      "salary": "Starting at $77,161 Per year (GS 9)",
-      "ats": "USAJOBS",
-      "california_eligibility": "local",
-      "role_fit": "unverified",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-31T22:43:45.703597+00:00"
+      "last_observed_at": "2027-01-01T22:48:12.852778+00:00"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Space Systems Command",
-      "title": "Financial Analyst",
-      "location": "Los Angeles, California",
-      "url": "https://www.usajobs.gov/job/898381100",
-      "date_posted": "2026-12-31",
-      "salary": "Starting at $104,349 Per year (NH 3)",
-      "ats": "USAJOBS",
-      "california_eligibility": "local",
-      "role_fit": "matched",
-      "feeds": [
-        "general"
-      ],
-      "last_observed_at": "2026-12-31T22:43:45.703586+00:00"
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "role": 0,
-    "location": 56,
+    "location": 54,
     "stale": 0
   }
 }

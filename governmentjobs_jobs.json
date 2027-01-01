@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-31 22:44 UTC",
-  "total": 38,
-  "new_count": 0,
+  "scraped_at": "2027-01-01 22:49 UTC",
+  "total": 40,
+  "new_count": 2,
   "jobs": [
     {
       "company": "City of Sacramento",
@@ -436,7 +436,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:44:10.129060+00:00"
+      "last_observed_at": "2027-01-01T22:49:11.669651+00:00"
     },
     {
       "company": "City of Sunnyvale",
@@ -451,7 +451,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:44:10.129064+00:00"
+      "last_observed_at": "2027-01-01T22:49:11.669658+00:00"
     },
     {
       "company": "Judicial Council of California",
@@ -481,7 +481,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:44:10.129065+00:00"
+      "last_observed_at": "2027-01-01T22:49:11.669660+00:00"
     },
     {
       "company": "County of Orange",
@@ -496,7 +496,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:44:10.129068+00:00"
+      "last_observed_at": "2027-01-01T22:49:11.669662+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -511,7 +511,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:44:10.129062+00:00"
+      "last_observed_at": "2027-01-01T22:49:11.669656+00:00"
     },
     {
       "company": "California State University, Fullerton",
@@ -526,7 +526,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:44:10.129067+00:00"
+      "last_observed_at": "2027-01-01T22:49:11.669661+00:00"
     },
     {
       "company": "City of Pasadena",
@@ -541,7 +541,7 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:44:10.129070+00:00"
+      "last_observed_at": "2027-01-01T22:49:11.669663+00:00"
     },
     {
       "company": "County of Los Angeles",
@@ -571,10 +571,71 @@
       "feeds": [
         "general"
       ],
-      "last_observed_at": "2026-12-31T22:44:10.129054+00:00"
+      "last_observed_at": "2027-01-01T22:49:11.669637+00:00"
+    },
+    {
+      "company": "City of Sacramento",
+      "title": "Administrative Analyst",
+      "location": "Sacramento, CA",
+      "url": "https://www.governmentjobs.com/jobs/5590751-0/administrative-analyst",
+      "date_posted": "",
+      "salary": "$77,672.41 - $109,292.88 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2027-01-01T22:49:11.669657+00:00"
+    },
+    {
+      "company": "Santa Clara Valley Water District (CA)",
+      "title": "Management Analyst II - Federal Affairs & Community Advocate",
+      "location": "San Jose, CA",
+      "url": "https://www.governmentjobs.com/jobs/5586679-0/management-analyst-ii-federal-affairs-community-advocate",
+      "date_posted": "",
+      "salary": "$133,744.00 - $171,184.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2027-01-01T22:49:11.669664+00:00"
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "City of Sacramento",
+      "title": "Administrative Analyst",
+      "location": "Sacramento, CA",
+      "url": "https://www.governmentjobs.com/jobs/5590751-0/administrative-analyst",
+      "date_posted": "",
+      "salary": "$77,672.41 - $109,292.88 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2027-01-01T22:49:11.669657+00:00"
+    },
+    {
+      "company": "Santa Clara Valley Water District (CA)",
+      "title": "Management Analyst II - Federal Affairs & Community Advocate",
+      "location": "San Jose, CA",
+      "url": "https://www.governmentjobs.com/jobs/5586679-0/management-analyst-ii-federal-affairs-community-advocate",
+      "date_posted": "",
+      "salary": "$133,744.00 - $171,184.00 Annually",
+      "ats": "NEOGOV",
+      "california_eligibility": "local",
+      "role_fit": "unverified",
+      "feeds": [
+        "general"
+      ],
+      "last_observed_at": "2027-01-01T22:49:11.669664+00:00"
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
